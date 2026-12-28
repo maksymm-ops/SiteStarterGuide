@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Site Starter Guide</title>
-<meta name="description" content="Гайд для Claude Code и Codex: как подготовить компьютер, собрать сайт на стартовом шаблоне и пользоваться готовыми промптами — материалы, Figma, дизайн-система, проверка и публикация.">
+<meta name="description" content="Гайд для Claude Code и Codex: какой пак взять, как собрать сайт по Figma или сразу в коде, вести дизайн и проекты без кода, готовые промпты, проверка и публикация.">
 <style>
 :root{--ink:#202020;--muted:#636363;--line:#e9e9e7;--soft:#f7f7f5;--side:272px}
 *{box-sizing:border-box}
@@ -176,38 +176,47 @@ SOFTWARE.
 </head>
 <body id="top">
 <a class="skip" href="#main">Перейти к материалам</a>
-<header class="masthead"><a class="brand" href="#top">Site Starter Guide</a><nav class="top-links" aria-label="Быстрый доступ"><a href="#topic-73e0875386">Как пользоваться</a><a href="https://learn.chatgpt.com/learn/codex" target="_blank" rel="noopener noreferrer">Помощь по Codex ↗</a><a href="#topic-d0578b52b3">Источники</a></nav><a class="primary-link" href="https://github.com/maisjandesign/codex-nextjs-site-starter/tree/main" target="_blank" rel="noopener noreferrer" title="Репозиторий Site Starter на GitHub">Открыть Site Starter ↗</a><button type="button" class="mobile-nav" aria-label="Открыть оглавление" aria-controls="guide-navigation" aria-expanded="false" disabled>Оглавление</button></header>
+<header class="masthead"><a class="brand" href="#top">Site Starter Guide</a><nav class="top-links" aria-label="Быстрый доступ"><a href="#topic-73e0875386">Как пользоваться</a><a href="https://learn.chatgpt.com/learn/codex" target="_blank" rel="noopener noreferrer">Помощь по Codex ↗</a><a href="#topic-d0578b52b3">Источники</a></nav><a class="primary-link" href="https://github.com/maksymm-ops/site-starter-max-edition-claude" target="_blank" rel="noopener noreferrer" title="Репозиторий Site Starter на GitHub (приватный)">Открыть Site Starter ↗</a><button type="button" class="mobile-nav" aria-label="Открыть оглавление" aria-controls="guide-navigation" aria-expanded="false" disabled>Оглавление</button></header>
 <aside id="guide-navigation" class="sidebar" aria-label="Навигация по гайду">
 <a class="brand" href="#main">Site Starter Guide</a>
 
 <div class="nav-heading">Темы</div>
-<nav class="toc" id="toc" aria-label="Оглавление"><details class="nav-group"><summary class="group-link"><span>Начало работы</span><span class="nav-chevron" aria-hidden="true"></span></summary><div class="topic-links"><a class="topic-link" href="#group-start">Обзор темы</a><a class="topic-link" href="#topic-73e0875386">Как пользоваться стартером сайтов (Claude Code и Codex)</a><a class="topic-link" href="#topic-8b45c98b3f">Какой промпт выбрать</a><a class="topic-link" href="#topic-fb0e02a7a1">Когда использовать этот шаблон</a><a class="topic-link" href="#topic-72bfdf868a">Лёгкий пак для небольших задач</a><a class="topic-link" href="#topic-1057fd494f">Один раз на каждый новый сайт</a><a class="topic-link" href="#topic-4c86213b29">Если переносишь старый проект: сначала разбери материалы</a><a class="topic-link" href="#topic-8480314642">Концепт во время подготовки</a><a class="topic-link" href="#topic-a87ea5ae82"><span class="prompt-number">Промпт 1. </span><span class="prompt-name">Начать новый сайт</span></a><a class="topic-link" href="#topic-1b8d7e3f9c"><span class="prompt-number">Промпт 1а. </span><span class="prompt-name">Проверить материалы до сборки</span></a><a class="topic-link" href="#topic-6934ed037c">Промпты для дальнейшей работы</a><a class="topic-link" href="#topic-3fe94ce63c"><span class="prompt-number">Промпт 4а. </span><span class="prompt-name">Подготовить изображения и шрифты</span></a></div></details><details class="nav-group"><summary class="group-link"><span>Claude и Codex</span><span class="nav-chevron" aria-hidden="true"></span></summary><div class="topic-links"><a class="topic-link" href="#group-tools">Обзор темы</a><a class="topic-link" href="#topic-93187eb564">Claude и Codex: что общее и что отличается</a><a class="topic-link" href="#topic-5d0ab69bba">Подготовить компьютер один раз</a></div></details><details class="nav-group"><summary class="group-link"><span>Контекст и перенос</span><span class="nav-chevron" aria-hidden="true"></span></summary><div class="topic-links"><a class="topic-link" href="#group-context">Обзор темы</a><a class="topic-link" href="#topic-c6c6f1ddaa">Куда попадает информация</a><a class="topic-link" href="#topic-5d5267c70a"><span class="prompt-number">Промпт 2. </span><span class="prompt-name">Продолжить в новом чате</span></a><a class="topic-link" href="#topic-48af86703a"><span class="prompt-number">Промпт 2а. </span><span class="prompt-name">Сохранить состояние перед новым чатом</span></a><a class="topic-link" href="#topic-5a9d0f845c"><span class="prompt-number">Промпт 2б. </span><span class="prompt-name">Подготовить проект к переносу на SSD</span></a><a class="topic-link" href="#topic-c885395a40"><span class="prompt-number">Промпт 2в. </span><span class="prompt-name">Продолжить перенесённый проект на другом компьютере</span></a><a class="topic-link" href="#topic-dadb0c57df"><span class="prompt-number">Промпт 3. </span><span class="prompt-name">Обновились сведения о клиенте или тексты</span></a><a class="topic-link" href="#topic-ae3134c592"><span class="prompt-number">Промпт 4. </span><span class="prompt-name">Добавить или заменить референс</span></a><a class="topic-link" href="#topic-059b5adb4a">GitHub: рабочие сценарии</a><a class="topic-link" href="#topic-b735a1d84c"><span class="prompt-number">Промпт 13. </span><span class="prompt-name">Сохранить проект на GitHub</span></a><a class="topic-link" href="#topic-bf1549d3f1"><span class="prompt-number">Промпт 14. </span><span class="prompt-name">Проверить и сохранить текущий этап</span></a><a class="topic-link" href="#topic-1af13181a1"><span class="prompt-number">Промпт 15. </span><span class="prompt-name">Попробовать изменение в отдельной ветке</span></a><a class="topic-link" href="#topic-e15e4f9ade"><span class="prompt-number">Промпт 16. </span><span class="prompt-name">Утвердить ветку и перенести в основную версию</span></a><a class="topic-link" href="#topic-035cd8c1bf"><span class="prompt-number">Промпт 17. </span><span class="prompt-name">Продолжить с другого компьютера или агента</span></a><a class="topic-link" href="#topic-0037c37f0f"><span class="prompt-number">Промпт 18. </span><span class="prompt-name">Отменить конкретное неудачное изменение</span></a><a class="topic-link" href="#topic-7e594dfaab">Разобрать бэкап</a><a class="topic-link" href="#topic-96b7e97fe1">Сохранить состояние и продолжить</a></div></details><details class="nav-group"><summary class="group-link"><span>Дизайн-система</span><span class="nav-chevron" aria-hidden="true"></span></summary><div class="topic-links"><a class="topic-link" href="#group-system">Обзор темы</a><a class="topic-link" href="#topic-c98cae454d"><span class="prompt-number">Промпт 5. </span><span class="prompt-name">Обновить дизайн-систему</span></a><a class="topic-link" href="#topic-aaf951a71b"><span class="prompt-number">Промпт 5а. </span><span class="prompt-name">Обновить дизайн-систему по утверждённым страницам</span></a><a class="topic-link" href="#topic-c45737d483"><span class="prompt-number">Промпт 5б. </span><span class="prompt-name">Создать первую дизайн-систему из концепта</span></a><a class="topic-link" href="#topic-49ad69c7be"><span class="prompt-number">Промпт 5в. </span><span class="prompt-name">Закрепить использование дизайн-системы</span></a><a class="topic-link" href="#topic-d2e2f38a9e"><span class="prompt-number">Промпт 5г. </span><span class="prompt-name">Точно повторить размеры утверждённого макета</span></a><a class="topic-link" href="#topic-becaac6fa5">Создать или обновить систему</a><a class="topic-link" href="#topic-e053b9caed">Создать или обновить Storybook</a></div></details><details class="nav-group"><summary class="group-link"><span>Страницы и правки</span><span class="nav-chevron" aria-hidden="true"></span></summary><div class="topic-links"><a class="topic-link" href="#group-pages">Обзор темы</a><a class="topic-link" href="#topic-aec64442ba"><span class="prompt-number">Промпт 6. </span><span class="prompt-name">Добавить страницу или раздел</span></a><a class="topic-link" href="#topic-33997f6706"><span class="prompt-number">Промпт 6а. </span><span class="prompt-name">Собрать дополнительную страницу в Figma</span></a><a class="topic-link" href="#topic-c501a98aa0"><span class="prompt-number">Промпт 6б. </span><span class="prompt-name">Внести правки клиента с понятным масштабом</span></a><a class="topic-link" href="#topic-da7930fd74"><span class="prompt-number">Промпт 6в. </span><span class="prompt-name">Подготовить мобильную версию без готового макета</span></a><a class="topic-link" href="#topic-1a4c41ea3a"><span class="prompt-number">Промпт 6г. </span><span class="prompt-name">Сделать три варианта одного блока</span></a><a class="topic-link" href="#topic-4cf6c04a6e"><span class="prompt-number">Промпт 6д. </span><span class="prompt-name">Применить выбранный вариант</span></a><a class="topic-link" href="#topic-493da9f165"><span class="prompt-number">Промпт 6е. </span><span class="prompt-name">Настроить анимации</span></a><a class="topic-link" href="#topic-bd2fe66765"><span class="prompt-number">Промпт 6ж. </span><span class="prompt-name">Подключить настоящую форму</span></a><a class="topic-link" href="#topic-d93945e89e"><span class="prompt-number">Промпт 6з. </span><span class="prompt-name">Перенести изменения сайта в Figma</span></a><a class="topic-link" href="#topic-99877e1968"><span class="prompt-number">Промпт 6и. </span><span class="prompt-name">Объяснить эффект перед реализацией</span></a><a class="topic-link" href="#topic-bcd9a902e1"><span class="prompt-number">Промпт 6к. </span><span class="prompt-name">Сделать кнопки и ссылки рабочими</span></a><a class="topic-link" href="#topic-3c430be4d9"><span class="prompt-number">Промпт 6л. </span><span class="prompt-name">Подготовить SEO и превью ссылок</span></a><a class="topic-link" href="#topic-cccce5e742"><span class="prompt-number">Промпт 6м. </span><span class="prompt-name">Подготовить передачу сайта клиенту</span></a></div></details><details class="nav-group"><summary class="group-link"><span>Проверка и публикация</span><span class="nav-chevron" aria-hidden="true"></span></summary><div class="topic-links"><a class="topic-link" href="#group-review">Обзор темы</a><a class="topic-link" href="#topic-1f951f9b87"><span class="prompt-number">Промпт 7. </span><span class="prompt-name">Проверить готовый сайт</span></a><a class="topic-link" href="#topic-d3169a9045"><span class="prompt-number">Промпт 7а. </span><span class="prompt-name">Проверить только выбранный участок</span></a><a class="topic-link" href="#topic-5200b8f40e"><span class="prompt-number">Промпт 7б. </span><span class="prompt-name">Проверить элемент в сложных условиях</span></a><a class="topic-link" href="#topic-570e26a824"><span class="prompt-number">Промпт 8. </span><span class="prompt-name">Провести отдельный аудит</span></a><a class="topic-link" href="#topic-255d864d8c"><span class="prompt-number">Промпт 9. </span><span class="prompt-name">Исправить замечания аудита</span></a><a class="topic-link" href="#topic-38918d09a6"><span class="prompt-number">Промпт 10. </span><span class="prompt-name">Подготовить публикацию</span></a><a class="topic-link" href="#topic-45eedc7162"><span class="prompt-number">Промпт 10а. </span><span class="prompt-name">Показать клиенту рабочую версию</span></a><a class="topic-link" href="#topic-8374e3f7dc"><span class="prompt-number">Промпт 10б. </span><span class="prompt-name">Проверить опубликованный сайт</span></a><a class="topic-link" href="#topic-67778fd1a6"><span class="prompt-number">Промпт 10в. </span><span class="prompt-name">Выбрать способ размещения сайта на Next.js</span></a><a class="topic-link" href="#topic-be60156a2c">Когда запускается независимая проверка</a></div></details><details class="nav-group"><summary class="group-link"><span>Правила и справка</span><span class="nav-chevron" aria-hidden="true"></span></summary><div class="topic-links"><a class="topic-link" href="#group-reference">Обзор темы</a><a class="topic-link" href="#topic-1d1e901ddf">Словарь для дизайнера</a><a class="topic-link" href="#topic-a689dcbe7b">Какие навыки входят в комплект</a><a class="topic-link" href="#topic-af64911bc9">Что шаблон делает по умолчанию</a><a class="topic-link" href="#topic-77af4db057"><span class="prompt-number">Промпт 11. </span><span class="prompt-name">Сайт или Storybook не запускается</span></a><a class="topic-link" href="#topic-6f96e45437"><span class="prompt-number">Промпт 12. </span><span class="prompt-name">Проверить обновление пака для старого проекта</span></a><a class="topic-link" href="#topic-75d4238e6e">Ежедневный короткий порядок</a><a class="topic-link" href="#topic-9a24d07e9d">Что важно помнить</a><a class="topic-link" href="#topic-831f5ea8f7">Глобальные сценарии и независимая проверка</a><a class="topic-link" href="#topic-2f9f16227e">Что включено</a><a class="topic-link" href="#topic-d0578b52b3">Источники</a></div></details></nav>
+<nav class="toc" id="toc" aria-label="Оглавление"><details class="nav-group"><summary class="group-link"><span>Начало работы</span><span class="nav-chevron" aria-hidden="true"></span></summary><div class="topic-links"><a class="topic-link" href="#group-start">Обзор темы</a><a class="topic-link" href="#topic-73e0875386">Как пользоваться стартером сайтов (Claude Code и Codex)</a><a class="topic-link" href="#topic-8b45c98b3f">Какой промпт выбрать</a><a class="topic-link" href="#topic-39de13e25e">Какой пак взять: Site Starter или Light</a><a class="topic-link" href="#topic-162953e4c1">Light: дизайн в Figma и проекты без кода</a><a class="topic-link" href="#topic-5311f55420">Light: готовые промпты</a><a class="topic-link" href="#topic-1057fd494f">Один раз на каждый новый сайт</a><a class="topic-link" href="#topic-4c86213b29">Если переносишь старый проект: сначала разбери материалы</a><a class="topic-link" href="#topic-8480314642">Концепт во время подготовки</a><a class="topic-link" href="#topic-a87ea5ae82"><span class="prompt-number">Промпт 1. </span><span class="prompt-name">Начать новый сайт</span></a><a class="topic-link" href="#topic-1b8d7e3f9c"><span class="prompt-number">Промпт 1а. </span><span class="prompt-name">Проверить материалы до сборки</span></a><a class="topic-link" href="#topic-44217cb482"><span class="prompt-number">Промпт 1б. </span><span class="prompt-name">Сделать сайт сразу в коде по брифу</span></a><a class="topic-link" href="#topic-40b383851c"><span class="prompt-number">Промпт 1в. </span><span class="prompt-name">Сверстать дизайн из проекта Light</span></a><a class="topic-link" href="#topic-6934ed037c">Промпты для дальнейшей работы</a><a class="topic-link" href="#topic-3fe94ce63c"><span class="prompt-number">Промпт 4а. </span><span class="prompt-name">Подготовить изображения и шрифты</span></a></div></details><details class="nav-group"><summary class="group-link"><span>Claude и Codex</span><span class="nav-chevron" aria-hidden="true"></span></summary><div class="topic-links"><a class="topic-link" href="#group-tools">Обзор темы</a><a class="topic-link" href="#topic-93187eb564">Claude и Codex: что общее и что отличается</a><a class="topic-link" href="#topic-5d0ab69bba">Подготовить компьютер один раз</a></div></details><details class="nav-group"><summary class="group-link"><span>Контекст и перенос</span><span class="nav-chevron" aria-hidden="true"></span></summary><div class="topic-links"><a class="topic-link" href="#group-context">Обзор темы</a><a class="topic-link" href="#topic-6adfbe12d1">Короткие команды</a><a class="topic-link" href="#topic-c6c6f1ddaa">Куда попадает информация</a><a class="topic-link" href="#topic-5d5267c70a"><span class="prompt-number">Промпт 2. </span><span class="prompt-name">Продолжить в новом чате</span></a><a class="topic-link" href="#topic-48af86703a"><span class="prompt-number">Промпт 2а. </span><span class="prompt-name">Сохранить состояние перед новым чатом</span></a><a class="topic-link" href="#topic-5a9d0f845c"><span class="prompt-number">Промпт 2б. </span><span class="prompt-name">Подготовить проект к переносу на SSD</span></a><a class="topic-link" href="#topic-c885395a40"><span class="prompt-number">Промпт 2в. </span><span class="prompt-name">Продолжить перенесённый проект на другом компьютере</span></a><a class="topic-link" href="#topic-dadb0c57df"><span class="prompt-number">Промпт 3. </span><span class="prompt-name">Обновились сведения о клиенте или тексты</span></a><a class="topic-link" href="#topic-ae3134c592"><span class="prompt-number">Промпт 4. </span><span class="prompt-name">Добавить или заменить референс</span></a><a class="topic-link" href="#topic-059b5adb4a">GitHub: рабочие сценарии</a><a class="topic-link" href="#topic-b735a1d84c"><span class="prompt-number">Промпт 13. </span><span class="prompt-name">Сохранить проект на GitHub</span></a><a class="topic-link" href="#topic-bf1549d3f1"><span class="prompt-number">Промпт 14. </span><span class="prompt-name">Проверить и сохранить текущий этап</span></a><a class="topic-link" href="#topic-1af13181a1"><span class="prompt-number">Промпт 15. </span><span class="prompt-name">Попробовать изменение в отдельной ветке</span></a><a class="topic-link" href="#topic-e15e4f9ade"><span class="prompt-number">Промпт 16. </span><span class="prompt-name">Утвердить ветку и перенести в основную версию</span></a><a class="topic-link" href="#topic-035cd8c1bf"><span class="prompt-number">Промпт 17. </span><span class="prompt-name">Продолжить с другого компьютера или агента</span></a><a class="topic-link" href="#topic-0037c37f0f"><span class="prompt-number">Промпт 18. </span><span class="prompt-name">Отменить конкретное неудачное изменение</span></a><a class="topic-link" href="#topic-7e594dfaab">Разобрать бэкап</a><a class="topic-link" href="#topic-96b7e97fe1">Сохранить состояние и продолжить</a></div></details><details class="nav-group"><summary class="group-link"><span>Дизайн-система</span><span class="nav-chevron" aria-hidden="true"></span></summary><div class="topic-links"><a class="topic-link" href="#group-system">Обзор темы</a><a class="topic-link" href="#topic-c98cae454d"><span class="prompt-number">Промпт 5. </span><span class="prompt-name">Обновить дизайн-систему</span></a><a class="topic-link" href="#topic-aaf951a71b"><span class="prompt-number">Промпт 5а. </span><span class="prompt-name">Обновить дизайн-систему по утверждённым страницам</span></a><a class="topic-link" href="#topic-c45737d483"><span class="prompt-number">Промпт 5б. </span><span class="prompt-name">Создать первую дизайн-систему из концепта</span></a><a class="topic-link" href="#topic-49ad69c7be"><span class="prompt-number">Промпт 5в. </span><span class="prompt-name">Закрепить использование дизайн-системы</span></a><a class="topic-link" href="#topic-d2e2f38a9e"><span class="prompt-number">Промпт 5г. </span><span class="prompt-name">Точно повторить размеры утверждённого макета</span></a><a class="topic-link" href="#topic-becaac6fa5">Создать или обновить систему</a><a class="topic-link" href="#topic-e053b9caed">Создать или обновить Storybook</a></div></details><details class="nav-group"><summary class="group-link"><span>Страницы и правки</span><span class="nav-chevron" aria-hidden="true"></span></summary><div class="topic-links"><a class="topic-link" href="#group-pages">Обзор темы</a><a class="topic-link" href="#topic-aec64442ba"><span class="prompt-number">Промпт 6. </span><span class="prompt-name">Добавить страницу или раздел</span></a><a class="topic-link" href="#topic-33997f6706"><span class="prompt-number">Промпт 6а. </span><span class="prompt-name">Собрать дополнительную страницу в Figma</span></a><a class="topic-link" href="#topic-c501a98aa0"><span class="prompt-number">Промпт 6б. </span><span class="prompt-name">Внести правки клиента с понятным масштабом</span></a><a class="topic-link" href="#topic-da7930fd74"><span class="prompt-number">Промпт 6в. </span><span class="prompt-name">Подготовить мобильную версию без готового макета</span></a><a class="topic-link" href="#topic-1a4c41ea3a"><span class="prompt-number">Промпт 6г. </span><span class="prompt-name">Сделать три варианта одного блока</span></a><a class="topic-link" href="#topic-4cf6c04a6e"><span class="prompt-number">Промпт 6д. </span><span class="prompt-name">Применить выбранный вариант</span></a><a class="topic-link" href="#topic-493da9f165"><span class="prompt-number">Промпт 6е. </span><span class="prompt-name">Настроить анимации</span></a><a class="topic-link" href="#topic-bd2fe66765"><span class="prompt-number">Промпт 6ж. </span><span class="prompt-name">Подключить настоящую форму</span></a><a class="topic-link" href="#topic-d93945e89e"><span class="prompt-number">Промпт 6з. </span><span class="prompt-name">Перенести изменения сайта в Figma</span></a><a class="topic-link" href="#topic-99877e1968"><span class="prompt-number">Промпт 6и. </span><span class="prompt-name">Объяснить эффект перед реализацией</span></a><a class="topic-link" href="#topic-bcd9a902e1"><span class="prompt-number">Промпт 6к. </span><span class="prompt-name">Сделать кнопки и ссылки рабочими</span></a><a class="topic-link" href="#topic-3c430be4d9"><span class="prompt-number">Промпт 6л. </span><span class="prompt-name">Подготовить SEO и превью ссылок</span></a><a class="topic-link" href="#topic-cccce5e742"><span class="prompt-number">Промпт 6м. </span><span class="prompt-name">Подготовить передачу сайта клиенту</span></a><a class="topic-link" href="#topic-be8227623f"><span class="prompt-number">Промпт 6н. </span><span class="prompt-name">Сделать следующую страницу в стиле готовой</span></a><a class="topic-link" href="#topic-c531ad89f2"><span class="prompt-number">Промпт 6о. </span><span class="prompt-name">Разобрать правки из видео</span></a><a class="topic-link" href="#topic-0fe5470d6e"><span class="prompt-number">Промпт 6п. </span><span class="prompt-name">Улучшить готовую страницу</span></a></div></details><details class="nav-group"><summary class="group-link"><span>Проверка и публикация</span><span class="nav-chevron" aria-hidden="true"></span></summary><div class="topic-links"><a class="topic-link" href="#group-review">Обзор темы</a><a class="topic-link" href="#topic-1f951f9b87"><span class="prompt-number">Промпт 7. </span><span class="prompt-name">Проверить готовый сайт</span></a><a class="topic-link" href="#topic-d3169a9045"><span class="prompt-number">Промпт 7а. </span><span class="prompt-name">Проверить только выбранный участок</span></a><a class="topic-link" href="#topic-5200b8f40e"><span class="prompt-number">Промпт 7б. </span><span class="prompt-name">Проверить элемент в сложных условиях</span></a><a class="topic-link" href="#topic-570e26a824"><span class="prompt-number">Промпт 8. </span><span class="prompt-name">Провести отдельный аудит</span></a><a class="topic-link" href="#topic-255d864d8c"><span class="prompt-number">Промпт 9. </span><span class="prompt-name">Исправить замечания аудита</span></a><a class="topic-link" href="#topic-38918d09a6"><span class="prompt-number">Промпт 10. </span><span class="prompt-name">Подготовить публикацию</span></a><a class="topic-link" href="#topic-45eedc7162"><span class="prompt-number">Промпт 10а. </span><span class="prompt-name">Показать клиенту рабочую версию</span></a><a class="topic-link" href="#topic-8374e3f7dc"><span class="prompt-number">Промпт 10б. </span><span class="prompt-name">Проверить опубликованный сайт</span></a><a class="topic-link" href="#topic-67778fd1a6"><span class="prompt-number">Промпт 10в. </span><span class="prompt-name">Выбрать способ размещения сайта на Next.js</span></a><a class="topic-link" href="#topic-be60156a2c">Когда запускается независимая проверка</a></div></details><details class="nav-group"><summary class="group-link"><span>Правила и справка</span><span class="nav-chevron" aria-hidden="true"></span></summary><div class="topic-links"><a class="topic-link" href="#group-reference">Обзор темы</a><a class="topic-link" href="#topic-1d1e901ddf">Словарь для дизайнера</a><a class="topic-link" href="#topic-a689dcbe7b">Какие навыки входят в комплект</a><a class="topic-link" href="#topic-af64911bc9">Что шаблон делает по умолчанию</a><a class="topic-link" href="#topic-77af4db057"><span class="prompt-number">Промпт 11. </span><span class="prompt-name">Сайт или Storybook не запускается</span></a><a class="topic-link" href="#topic-6f96e45437"><span class="prompt-number">Промпт 12. </span><span class="prompt-name">Проверить обновление пака для старого проекта</span></a><a class="topic-link" href="#topic-75d4238e6e">Ежедневный короткий порядок</a><a class="topic-link" href="#topic-4f6df28a6d">Как тратить меньше токенов</a><a class="topic-link" href="#topic-4663fcb25b">Частые вопросы</a><a class="topic-link" href="#topic-9a24d07e9d">Что важно помнить</a><a class="topic-link" href="#topic-831f5ea8f7">Глобальные сценарии и независимая проверка</a><a class="topic-link" href="#topic-2f9f16227e">Что включено</a><a class="topic-link" href="#topic-d0578b52b3">Источники</a></div></details></nav>
 <a class="source-link" href="codex-nextjs-site-starter-guide-ru.md">Исходный гайд .md</a>
 <div class="mobile-resources"></div>
 </aside>
 <main id="main" tabindex="-1">
 <header class="page-header">
 <h1>Гайд и промпты для сайта</h1>
-<p class="lede">Для Claude Code и Codex: подготовка компьютера, сборка сайта на стартовом шаблоне и готовые промпты.</p>
+<p class="lede">Для Claude Code и Codex: сайты на Site Starter, дизайн в Figma и проекты без кода на Light, готовые промпты.</p>
 <div role="search">
 <label class="search-box" for="search"><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Поиск по гайду" aria-label="Поиск по всему гайду" autocomplete="off" disabled><button type="button" class="clear" aria-label="Очистить поиск" hidden>×</button></label>
-<div class="search-options"><a class="quick-link" href="#group-context">Бэкап</a><a class="quick-link" href="#group-system">Дизайн-система</a><a class="quick-link" href="#topic-be60156a2c">Ревью</a><label class="prompt-filter"><input id="prompt-only" type="checkbox" disabled>Только промпты</label><span id="result-count" role="status" hidden></span></div>
+<div class="search-options"><a class="quick-link" href="#topic-5311f55420">Light</a><a class="quick-link" href="#group-context">Бэкап</a><a class="quick-link" href="#group-system">Дизайн-система</a><a class="quick-link" href="#topic-be60156a2c">Ревью</a><label class="prompt-filter"><input id="prompt-only" type="checkbox" disabled>Только промпты</label><span id="result-count" role="status" hidden></span></div>
 </div>
 </header>
 <noscript><p>Для поиска и копирования включи JavaScript. Все материалы доступны ниже; промпты можно выделить и скопировать вручную.</p><style>@media(max-width:780px){.toc{display:block;max-height:140px}}</style></noscript>
-<section class="category-section" id="categories" aria-labelledby="categories-title"><h2 id="categories-title">Темы гайда</h2><div class="category-grid"><a class="category-card" href="#group-start"><h3>Начало работы</h3><p>Выбор шаблона, материалы и первый сайт</p><span class="category-art" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg></span></a><a class="category-card" href="#group-tools"><h3>Claude и Codex</h3><p>Что общее, чем отличаются и как подготовить компьютер</p><span class="category-art" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+<section class="category-section" id="categories" aria-labelledby="categories-title"><h2 id="categories-title">Темы гайда</h2><div class="category-grid"><a class="category-card" href="#group-start"><h3>Начало работы</h3><p>Какой пак взять, материалы и первый сайт</p><span class="category-art" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg></span></a><a class="category-card" href="#group-tools"><h3>Claude и Codex</h3><p>Что общее, чем отличаются и как подготовить компьютер</p><span class="category-art" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
 </span></a><a class="category-card" href="#group-context"><h3>Контекст и перенос</h3><p>Бриф, новый чат, SSD и другой компьютер</p><span class="category-art" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></span></a><a class="category-card" href="#group-system"><h3>Дизайн-система</h3><p>Концепт, общие элементы и Storybook</p><span class="category-art" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></span></a><a class="category-card" href="#group-pages"><h3>Страницы и правки</h3><p>Figma, сайт, клиентские правки и мобильная версия</p><span class="category-art" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg></span></a><a class="category-card" href="#group-review"><h3>Проверка и публикация</h3><p>Независимое ревью, аудит и исправления</p><span class="category-art" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span></a><a class="category-card" href="#group-reference"><h3>Правила и справка</h3><p>Состав пака, глобальные настройки и источники</p><span class="category-art" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span></a></div></section>
-<div id="materials"><section class="topic-group" id="group-start"><h2>Начало работы</h2><details class="topic" id="topic-73e0875386" data-alias="topic-27fdcb8140" data-group="start" data-prompt="false"><summary><h3 class="topic-title">Как пользоваться стартером сайтов (Claude Code и Codex)</h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p>Памятка для нового клиентского сайта и дальнейшей работы с ним.
-Шаблон: <a href="https://github.com/maksymm-ops/site-starter-max-edition-claude">site-starter-max-edition-claude</a> — твой приватный
-репозиторий. Он сделан на основе
+<div id="materials"><section class="topic-group" id="group-start"><h2>Начало работы</h2><details class="topic" id="topic-73e0875386" data-alias="topic-27fdcb8140" data-group="start" data-prompt="false"><summary><h3 class="topic-title">Как пользоваться стартером сайтов (Claude Code и Codex)</h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p>Памятка для клиентских сайтов и проектов без кода: какой пак взять, что
+написать агенту и что проверить самому.</p>
+<p><strong>Паков два:</strong></p>
+<ul>
+<li><strong>Site Starter</strong> — <a href="https://github.com/maksymm-ops/site-starter-max-edition-claude">site-starter-max-edition-claude</a>,
+твой приватный репозиторий. Всё, что верстается: сайт, лендинг, страница.
+По Figma, по скриншоту или сразу в коде по брифу.</li>
+<li><strong>Light</strong> — <a href="https://github.com/maksymm-ops/light-starter">light-starter</a>.
+Дизайн в Figma и проекты без кода: стратегия, исследование, тексты, учёт.</li>
+</ul>
+<p>Site Starter сделан на основе
 <a href="https://github.com/maisjandesign/codex-nextjs-site-starter">codex-nextjs-site-starter</a>
-Маиса и работает и в Claude Code, и в Codex. Гайд сверен с шаблоном
-6 октября 2026 года.</p>
-<p><strong>Коротко:</strong> создай отдельную копию шаблона для каждого сайта, открой её
-в Claude Code или Codex, дай материалы клиента и точный кадр Figma или
-скриншот. Агент (Claude или Codex) подготовит проект, соберёт страницы,
-покажет их локально и проверит результат. Публикация — отдельный шаг.</p>
-<p>Этот гайд написан для дизайнера, который поручает сборку сайта агенту.
+Маиса. Оба пака работают и в Claude Code, и в Codex. Гайд сверен с ними
+28 декабря 2026 года.</p>
+<p><strong>Коротко:</strong> сделай отдельную копию пака под проект, сложи всё от клиента
+в папку <code>inbox/</code>, открой копию в Claude Code или Codex и отправь один из
+промптов ниже. Агент сам подготовит проект, соберёт страницы, покажет их
+на твоём компьютере и проверит. Публикация — отдельный шаг, только после
+твоего «да».</p>
+<p>Этот гайд написан для дизайнера, который поручает работу агенту.
 Промпты одинаковые для Claude и Codex. Команды и устройство кода
 запоминать не нужно: укажи результат, источник дизайна и границы задачи.
 Дополнительные сценарии ниже — наши рабочие запросы; агент выполняет их
@@ -221,6 +230,10 @@ SOFTWARE.
 </thead>
 <tbody>
 <tr>
+<td>Не знаешь, какой пак взять</td>
+<td>Раздел «Какой пак взять: Site Starter или Light».</td>
+</tr>
+<tr>
 <td>Готовишь компьютер (дома или на работе)</td>
 <td>Раздел «Подготовить компьютер один раз».</td>
 </tr>
@@ -233,15 +246,27 @@ SOFTWARE.
 <td>Дополнение «Концепт во время подготовки».</td>
 </tr>
 <tr>
-<td>Хочешь сразу собрать новый сайт по макету</td>
+<td>Есть дизайн (Figma или скриншот), нужен сайт</td>
 <td>Промпт 1.</td>
+</tr>
+<tr>
+<td>Дизайна нет, делаем сразу в коде по брифу</td>
+<td>Промпт 1б.</td>
+</tr>
+<tr>
+<td>Дизайн сделан в Light, пора верстать</td>
+<td>Промпт 1в.</td>
+</tr>
+<tr>
+<td>Дизайн в Figma, стратегия, тексты, исследование, учёт</td>
+<td>Раздел «Light: готовые промпты».</td>
 </tr>
 <tr>
 <td>Клиент позже будет менять контент через CMS</td>
 <td>Дополнение к промпту 1 «Подготовить сайт к CMS».</td>
 </tr>
 <tr>
-<td>Проверить материалы до сборки</td>
+<td>Разобрать папку <code>inbox/</code> и проверить материалы до сборки</td>
 <td>Промпт 1а.</td>
 </tr>
 <tr>
@@ -341,6 +366,18 @@ SOFTWARE.
 <td>Промпт 6м.</td>
 </tr>
 <tr>
+<td>Сделать следующую страницу в стиле готовой</td>
+<td>Промпт 6н.</td>
+</tr>
+<tr>
+<td>Правки пришли в видео (Loom, запись экрана)</td>
+<td>Промпт 6о.</td>
+</tr>
+<tr>
+<td>Улучшить готовую страницу, если она выглядит слабо</td>
+<td>Промпт 6п.</td>
+</tr>
+<tr>
 <td>Проверяешь реализацию или заказываешь отдельный аудит</td>
 <td>Промпты 7 или 8; исправления — 9.</td>
 </tr>
@@ -401,6 +438,14 @@ SOFTWARE.
 <td>Промпт 18.</td>
 </tr>
 <tr>
+<td>Закрепить результат, факт или решение в памяти</td>
+<td>Раздел «Короткие команды».</td>
+</tr>
+<tr>
+<td>Чат стал дорогим или медленным</td>
+<td>Раздел «Как тратить меньше токенов».</td>
+</tr>
+<tr>
 <td>Используешь глобальные сценарии или независимое ревью</td>
 <td>Раздел «Глобальные сценарии и независимая проверка».</td>
 </tr>
@@ -408,21 +453,58 @@ SOFTWARE.
 </table>
 <p>В квадратных скобках указывай свои данные. Для переноса между Figma и сайтом
 всегда обозначай, какую версию утвердили и куда переносить её решения.</p>
-</div></details><details class="topic" id="topic-fb0e02a7a1" data-group="start" data-prompt="false"><summary><h3 class="topic-title">Когда использовать этот шаблон</h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><ul>
-<li>Ты делаешь новый сайт по макету Figma или скриншоту.</li>
-<li>Вам нужны анимации и единые стили для всех страниц.</li>
-<li>Ты хочешь отдельно просматривать кнопки, карточки и другие части сайта в
-Storybook (каталоге элементов сайта).</li>
-</ul>
-<p>Шаблон рассчитан прежде всего на <strong>визуальный образец</strong>. Если ты хочешь
-придумать дизайн с нуля, сначала подготовьте набросок, подборку примеров или
-согласованное визуальное направление. Один текстовый бриф сам по себе не даёт
-шаблону образца для сравнения.</p>
-</div></details><details class="topic" id="topic-72bfdf868a" data-group="start" data-prompt="true"><summary><h3 class="topic-title">Лёгкий пак для небольших задач</h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p>Для секций в Figma, мелких правок, одной страницы существующего проекта и
-быстрых HTML-концептов есть отдельный пак —
-<a href="https://github.com/maksymm-ops/light-starter">light-starter</a>. В нём нет кода
-и установки: это папка-«память» проекта. Правила для агента занимают около
-1 тыс. токенов, поэтому каждый новый чат стартует почти бесплатно.</p>
+</div></details><details class="topic" id="topic-39de13e25e" data-alias="topic-fb0e02a7a1" data-group="start" data-prompt="false"><summary><h3 class="topic-title">Какой пак взять: Site Starter или Light</h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p>Правило простое: <strong>верстаем — Site Starter, не верстаем — Light.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Что делаешь</th>
+<th>Что взять</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Сайт, лендинг или страница, дизайн уже есть (Figma, скриншот)</td>
+<td>Site Starter, промпт 1</td>
+</tr>
+<tr>
+<td>Сайт сразу в коде: есть только бриф, тексты или вайрфрейм</td>
+<td>Site Starter, промпт 1б</td>
+</tr>
+<tr>
+<td>Дизайн в Figma: секции, страницы, дизайн-система</td>
+<td>Light</td>
+</tr>
+<tr>
+<td>Сначала дизайн в Figma, потом сайт</td>
+<td>Light, а после утверждения — Site Starter, промпт 1в</td>
+</tr>
+<tr>
+<td>Стратегия, исследование, тексты, план, учёт</td>
+<td>Light</td>
+</tr>
+<tr>
+<td>Правка на сайте, который уже есть</td>
+<td>Чат в папке этого сайта, пак не нужен</td>
+</tr>
+<tr>
+<td>Быстрый HTML-файл, чтобы показать идею</td>
+<td>Light: попроси прямо, файл ляжет в <code>out/</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Что внутри Site Starter:</strong> Next.js (каркас сайта), GSAP (анимация), Storybook
+(каталог элементов сайта), общая сетка 8 пикселей, навыки под каждый этап и
+проверки одной командой.</p>
+<p><strong>Что внутри Light:</strong> только папка-«память» проекта и правила для агента.
+Кода и установки нет.</p>
+<p>Дизайн с нуля теперь не требует макета. Агент берёт бриф, твои референсы
+(или 2–3 из библиотеки), предлагает одно направление и сначала показывает
+первый экран. Чем точнее бриф, тем меньше кругов правок.</p>
+</div></details><details class="topic" id="topic-162953e4c1" data-alias="topic-72bfdf868a" data-group="start" data-prompt="true"><summary><h3 class="topic-title">Light: дизайн в Figma и проекты без кода</h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p><a href="https://github.com/maksymm-ops/light-starter">light-starter</a> — пак для двух
+видов работы: <strong>дизайн в Figma</strong> и <strong>любой проект, где важно не терять
+контекст</strong> (стратегия, исследование, тексты, планы, учёт). Это папка-«память»:
+новый чат сам читает, что решено и что дальше, и пересказывать проект не нужно.
+Правила для агента занимают около 2 тыс. токенов, то есть почти ничего.</p>
 <table>
 <thead>
 <tr>
@@ -433,11 +515,11 @@ Storybook (каталоге элементов сайта).</li>
 <tbody>
 <tr>
 <td>Коротко о проекте, ссылки, текущая задача, решения</td>
-<td><code>PROJECT.md</code> (каждый чат читает только его)</td>
+<td><code>PROJECT.md</code> (каждый чат начинает с него)</td>
 </tr>
 <tr>
 <td>Дизайн-правила со статусами: утверждено / используется / предложение / устарело</td>
-<td><code>DESIGN.md</code></td>
+<td><code>DESIGN.md</code> (в проекте без дизайна агент его уберёт)</td>
 </tr>
 <tr>
 <td>Все источники с номерами (M — от клиента, R — референсы) и статусом</td>
@@ -452,58 +534,91 @@ Storybook (каталоге элементов сайта).</li>
 <td><code>materials/</code>, <code>refs/</code></td>
 </tr>
 <tr>
-<td>Готовые файлы (HTML, экспорт), только если они есть</td>
+<td>Готовые файлы (документы, экспорт), только если они есть</td>
 <td><code>out/</code></td>
+</tr>
+<tr>
+<td>Учёт и планы, только если нужны</td>
+<td><code>tracker.md</code>, <code>plans/</code></td>
 </tr>
 </tbody>
 </table>
-<p><strong>Когда какой пак:</strong> результат будет жить по ссылке как сайт на Next.js и
-расти — большой пак. Макет в Figma, правка, концепт, одна страница чужого
-проекта — лёгкий. Если лёгкий проект вырос, агент сам предложит перейти.</p>
-<p>Правила работы: один результат — один чат; память обновляется сразу и
-только когда результат принят; найденное по дороге агент записывает тебе
-в «ждёт решения», а не делает сам, и в конце каждого отчёта пишет одну строку
-про находки (или «новых находок нет»); если неясно то, что меняет результат,
-спрашивает до начала работы коротким списком; одна проверка — и стоп.</p>
-<p>Начать проект (скопируй папку шаблона или нажми <strong>Use this template</strong>,
-сложи всё в <code>inbox/</code>, открой папку в Claude или Codex):</p>
-<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Лёгкий пак для небольших задач">Копировать промпт</button></div><pre><code class="language-text">Разбери inbox и заполни память проекта.
+<p><strong>Как начать:</strong></p>
+<ol>
+<li>Нажми <strong>Use this template</strong> на GitHub или скопируй папку пака и назови по
+проекту.</li>
+<li>Сложи всё, что есть, в <code>inbox/</code>. Ссылки — в любой <code>.txt</code>, можно с
+пометками «нравится / не нравится».</li>
+<li>Открой папку в Claude Code или Codex и отправь:</li>
+</ol>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Light: дизайн в Figma и проекты без кода">Копировать промпт</button></div><pre><code class="language-text">Разбери inbox и заполни память проекта.
 </code></pre></div>
-<p>Секции в Figma (открой файл в Figma Desktop и запусти плагин Desktop Bridge):</p>
-<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Лёгкий пак для небольших задач">Копировать промпт</button></div><pre><code class="language-text">Нарисуй в Figma секции [какие] на странице [название страницы].
+<ol start="4">
+<li>Посмотри отчёт и ответь на вопросы. Дальше — задачи, по одной на чат.</li>
+</ol>
+<p><strong>Как он работает:</strong> память обновляется только после твоего «принято»;
+найденное по дороге агент записывает в «ждёт решения», а не делает сам;
+вопросы задаёт до начала работы коротким списком; одна проверка — и стоп.</p>
+<p>Для Figma перед задачей открой файл в Figma Desktop и запусти плагин
+Plugins → Development → <strong>Figma Desktop Bridge</strong>.</p>
+</div></details><details class="topic" id="topic-5311f55420" data-group="start" data-prompt="true"><summary><h3 class="topic-title">Light: готовые промпты</h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p>Новая задача в том же проекте — просто новый чат в этой папке.</p>
+<p>Секции или страница в Figma:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Light: готовые промпты">Копировать промпт</button></div><pre><code class="language-text">Нарисуй в Figma [какие секции / страницу] на странице [название страницы].
 Используй стили и компоненты файла. Новое отметь как предложение.
 </code></pre></div>
-<p>Быстрый концепт:</p>
-<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Лёгкий пак для небольших задач">Копировать промпт</button></div><pre><code class="language-text">Сделай концепт [первого экрана / страницы] в HTML. Тексты, которые
-придумаешь, отметь в отчёте.
+<p>Дополнительная страница по утверждённой главной:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Light: готовые промпты">Копировать промпт</button></div><pre><code class="language-text">Собери в Figma страницу [название] в стиле утверждённой главной [ссылка на кадр].
+Структура и тексты: [материалы]. Сначала покажи план: какие блоки берёшь
+готовые, а какие новые.
 </code></pre></div>
-<p>Правка страницы существующего проекта (путь к коду записан в <code>PROJECT.md</code>):</p>
-<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Лёгкий пак для небольших задач">Копировать промпт</button></div><pre><code class="language-text">Поправь [страницу] в проекте: [что именно]. Сделай точку отката в Git,
-одна проверка в браузере.
+<p>Дизайн-система по утверждённым экранам:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Light: готовые промпты">Копировать промпт</button></div><pre><code class="language-text">Собери дизайн-систему в Figma по утверждённым экранам [ссылки на кадры].
+Переменные, стили текста, компоненты — на странице Design system.
 </code></pre></div>
-<p>Новая задача в том же проекте — просто новый чат в этой папке: агент сам
-прочитает память. Короткие команды: «Принято» — результат утверждён, агент
-обновит память; «Запомни: …» — закрепить факт или решение; «Устарело: …» —
-убрать неактуальное. Полный список промптов и FAQ — в README лёгкого пака. Перенести выросший проект:</p>
-<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Лёгкий пак для небольших задач">Копировать промпт</button></div><pre><code class="language-text">Проект вырос до полноценного сайта. Перенеси его в site-starter:
-создай копию шаблона, перенеси факты, дизайн-правила и источники
-из памяти этого проекта и покажи, что получилось.
+<p>Стратегия, план или документ:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Light: готовые промпты">Копировать промпт</button></div><pre><code class="language-text">Составь [план / стратегию / документ]: [о чём, для кого]. Сначала покажи
+структуру, потом пиши. Догадки отметь.
 </code></pre></div>
+<p>Исследование или выбор:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Light: готовые промпты">Копировать промпт</button></div><pre><code class="language-text">Сравни [варианты] для [задачи]. Важно: [критерии]. Сначала ответ и
+рекомендация, потом источники с датой проверки.
+</code></pre></div>
+<p>Вести учёт (задачи, цифры, сроки):</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Light: готовые промпты">Копировать промпт</button></div><pre><code class="language-text">Заведи учёт: [что считаем]. Обновляй таблицу, когда пишу новые данные.
+</code></pre></div>
+<p>Клиент изменил требования:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Light: готовые промпты">Копировать промпт</button></div><pre><code class="language-text">Клиент изменил требования: [что изменилось]. Обнови память, покажи, что
+это затрагивает из уже сделанного. Пока ничего не переделывай.
+</code></pre></div>
+<p>Старая запущенная папка (навык <code>tidy-project</code>; агент сначала покажет план
+«было → станет» и ничего не удалит):</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Light: готовые промпты">Копировать промпт</button></div><pre><code class="language-text">Наведи порядок в проекте
+</code></pre></div>
+<p>Дизайн утверждён, дальше вёрстка. Сначала проверь память здесь, потом открой
+копию Site Starter и отправь промпт 1в:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Light: готовые промпты">Копировать промпт</button></div><pre><code class="language-text">Дизайн утверждён, дальше вёрстка. Проверь, что в памяти есть всё для неё:
+ссылки на утверждённые кадры, тексты, шрифты, картинки. Чего не хватает?
+</code></pre></div>
+<p>Остальные промпты и ответы на вопросы — в
+<a href="https://github.com/maksymm-ops/light-starter/blob/main/README.md">README пака</a>.</p>
 </div></details><details class="topic" id="topic-1057fd494f" data-group="start" data-prompt="false"><summary><h3 class="topic-title">Один раз на каждый новый сайт</h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><ol>
-<li>Создай копию шаблона под клиента. Проще всего: открой
+<li>Создай копию Site Starter под клиента. Проще всего: открой
 <a href="https://github.com/maksymm-ops/site-starter-max-edition-claude">свой шаблон на GitHub</a>, нажми <strong>Use this template → Create a
 new repository</strong>, назови по проекту клиента, выбери <strong>Private</strong> и
 скопируй на компьютер. Или попроси агента сделать локальную копию
-командой <code>npm run new-project</code>.</li>
+командой <code>npm run new-project</code> — она сразу убирает демо-страницу.</li>
+<li>Сложи всё от клиента в папку <code>inbox/</code> новой копии: бриф, тексты, логотип,
+фотографии, шрифты, скриншоты. Ссылки, в том числе на <strong>конкретный кадр</strong>
+Figma, можно положить в любой <code>.txt</code>.</li>
 <li>Открой <strong>новую папку</strong> в Claude Code или Codex как отдельный проект.
 В её корне должны быть <code>AGENTS.md</code> и <code>package.json</code>.</li>
-<li>Подготовь сведения о клиенте, тексты, логотип, фотографии, шрифты и
-ссылку на <strong>конкретный кадр</strong> Figma. Если Figma нет, приложи скриншоты
-компьютерной и, если есть, мобильной версии.</li>
-<li>Отправь стартовый промпт ниже. Агент сам скачает пакеты сайта
-(<code>npm run setup</code>) и удалит демо-страницу шаблона (<code>npm run clean-demo</code>).
+<li>Отправь стартовый промпт: <strong>1</strong> — дизайн есть, <strong>1б</strong> — делаем сразу в коде,
+<strong>1в</strong> — дизайн сделан в Light. Не уверен, что материалов хватает, — начни
+с промпта 1а. Агент сам скачает пакеты сайта и уберёт демо.
 Нужны Node.js 22.14 или новее и доступ к интернету.</li>
 </ol>
+<p>Файлы из <code>inbox/</code> и <code>materials/</code> остаются только на твоём компьютере: в Git они
+не попадают. На сайт идут облегчённые копии картинок.</p>
 <p><strong>Не работай в самом шаблоне как в проекте клиента.</strong> У каждого сайта
 своя копия и свой репозиторий. Шаблон улучшаем отдельно.</p>
 </div></details><details class="topic" id="topic-4c86213b29" data-group="start" data-prompt="true"><summary><h3 class="topic-title">Если переносишь старый проект: сначала разбери материалы</h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p>Этот вариант включает <strong>настройку нового проекта из пака и перенос контекста</strong>
@@ -573,42 +688,53 @@ Figma. На этом шаге агент изучает оформление и 
 Пока подготовь сведения для дизайн-системы, без изменения сайта.
 Если доступа к Figma нет, укажи ограничение в отчёте.
 </code></pre></div>
-</div></details><details class="topic" id="topic-a87ea5ae82" data-group="start" data-prompt="true"><summary><h3 class="topic-title"><span class="prompt-number">Промпт 1. </span><span class="prompt-name">Начать новый сайт</span></h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p>Скопируй и заполни поля в квадратных скобках. Приложи материалы к
-сообщению или укажи, где они лежат в папке проекта.</p>
+</div></details><details class="topic" id="topic-a87ea5ae82" data-group="start" data-prompt="true"><summary><h3 class="topic-title"><span class="prompt-number">Промпт 1. </span><span class="prompt-name">Начать новый сайт</span></h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p><strong>Когда использовать:</strong> Дизайн уже есть: кадр Figma или скриншоты. Дизайна
+нет — бери промпт 1б.</p>
+<p>Материалы сложи в <code>inbox/</code>, потом заполни поля в квадратных скобках.</p>
+<p>Короткий вариант, если всё лежит в <code>inbox/</code>:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 1. Начать новый сайт">Копировать промпт</button></div><pre><code class="language-text">Сверстай страницу по Figma: [ссылка на кадр]. Материалы в inbox.
+Мобильной версии в макете [нет / есть: ссылка].
+</code></pre></div>
+<p>По скриншоту:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 1. Начать новый сайт">Копировать промпт</button></div><pre><code class="language-text">Сверстай страницу по скриншоту из inbox. Меняем: [тексты / логотип / ничего].
+</code></pre></div>
+<p>Подробный вариант, для сайта из нескольких страниц:</p>
 <div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 1. Начать новый сайт">Копировать промпт</button></div><pre><code class="language-text">Мы начинаем новый сайт в этой папке. Прочитай AGENTS.md и следуй ему.
-Выполни npm run setup и npm run clean-demo. Если настройка не прошла,
-сообщи точную причину и исправь то, что можешь исправить безопасно.
+Подготовь проект и убери демо. Если настройка не прошла, сообщи точную
+причину и исправь то, что можешь исправить безопасно.
 
 Клиент: [название и чем занимается].
 Цель сайта: [что посетитель должен понять или сделать].
 Страницы и разделы: [список].
 Язык сайта: [например, русский].
-Язык рабочих документов: [английский по умолчанию или русский].
-Тексты и факты: [где лежат; что утверждено клиентом].
-Макет: [ссылка на кадр Figma или скриншоты с шириной в имени файла,
-например design/reference/desktop-1440.png].
+Макет: [ссылка на кадр Figma или скриншоты в inbox с шириной в имени
+файла, например desktop-1440.png].
+Тексты и факты: [что в inbox утверждено клиентом, а что черновик].
 Дополнительные референсы: [ссылки и что именно в них нравится].
-Файлы бренда: [логотип, шрифты, фотографии, иконки].
+Файлы бренда: [логотип, шрифты, фотографии, иконки — что лежит в inbox].
 Анимации: [как в шаблоне / спокойнее / без анимаций].
+Нельзя трогать: [например, тексты и порядок разделов].
 Готово, когда: [3–7 проверяемых пунктов, например «форма присылает заявку
 на почту», «меню на телефоне открывается и закрывается», «первый экран
 совпадает с макетом»].
 
-После успешной настройки запиши бриф и источники, затем собери сайт по
-материалам. Не выдавай предположения за утверждённые факты клиента.
-Замени демонстрационные цвета, шрифт, изображения и тексты. Сохрани общие
-стили и компоненты, подготовь отдельный Storybook. Проверь сайт на широком
-и узком экране, работу кнопок и ссылок, анимации и обе сборки. Сообщи,
-что готово, что пришлось предположить и чего не хватает.
+Сначала разбери inbox, запиши бриф и покажи список несостыковок в макете.
+Если страниц несколько, покажи план и дождись моего «ок». Не выдавай
+предположения за факты клиента: чего нет, пометь заглушкой.
+В конце сообщи, что готово, что пришлось предположить и чего не хватает.
 </code></pre></div>
 <p>Язык сайта задаётся в промпте, по умолчанию английский. Рабочие файлы
 агент ведёт на английском, с тобой общается по-русски. Правило отступов
 шаблона — шаг в 8 пикселей: например, 23 пикселя он округлит до 24. Поэтому
-некоторые размеры могут слегка отличаться от исходного макета.</p>
+некоторые размеры могут слегка отличаться от исходного макета. Нужно точь-в-точь —
+смотри промпт 5г.</p>
 </div></details><details class="topic" id="topic-1b8d7e3f9c" data-group="start" data-prompt="true"><summary><h3 class="topic-title"><span class="prompt-number">Промпт 1а. </span><span class="prompt-name">Проверить материалы до сборки</span></h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p><strong>Когда использовать:</strong> Материалы уже собраны, но ты ещё не знаешь, достаточно ли их для сайта.</p>
-<p><strong>Что приложить:</strong> Папку с материалами, бриф и ссылку на утверждённый макет.</p>
-<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 1а. Проверить материалы до сборки">Копировать промпт</button></div><pre><code class="language-text">Изучи материалы проекта: [папка] и утверждённый макет: [ссылка].
-Сначала выполни предусмотренную паком настройку проекта и проверь её результат.
+<p><strong>Что приложить:</strong> Всё от клиента в <code>inbox/</code> и ссылку на утверждённый макет, если он есть.</p>
+<p>Коротко:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 1а. Проверить материалы до сборки">Копировать промпт</button></div><pre><code class="language-text">Разбери inbox. Покажи, что понял, чего не хватает и что друг другу противоречит.
+</code></pre></div>
+<p>Подробнее:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 1а. Проверить материалы до сборки">Копировать промпт</button></div><pre><code class="language-text">Разбери inbox и изучи утверждённый макет: [ссылка / макета нет].
 Составь короткий список: что уже есть, чего не хватает и где материалы
 противоречат друг другу. Проверь тексты, изображения, шрифты, мобильный макет
 и состояния основных элементов. Отдели обязательное для старта от того,
@@ -616,14 +742,51 @@ Figma. На этом шаге агент изучает оформление и 
 Сайт пока не собирай. Задай только вопросы, без которых нельзя продолжить.
 </code></pre></div>
 <p><strong>Что должно получиться:</strong> Понятный список готовых материалов и недостающих данных до начала сборки.</p>
+</div></details><details class="topic" id="topic-44217cb482" data-group="start" data-prompt="true"><summary><h3 class="topic-title"><span class="prompt-number">Промпт 1б. </span><span class="prompt-name">Сделать сайт сразу в коде по брифу</span></h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p><strong>Когда использовать:</strong> Макета нет, есть бриф, тексты или вайрфрейм (схема
+страницы без оформления), и сайт делаем сразу в коде.</p>
+<p><strong>Что приложить:</strong> Бриф и тексты в <code>inbox/</code>, 1–3 референса с пометкой, что
+именно в них нравится. Референсов нет — агент подберёт из твоей библиотеки.</p>
+<p>Коротко:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 1б. Сделать сайт сразу в коде по брифу">Копировать промпт</button></div><pre><code class="language-text">Сделай сайт сразу в коде по брифу из inbox. Сначала покажи первый экран.
+</code></pre></div>
+<p>Подробнее:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 1б. Сделать сайт сразу в коде по брифу">Копировать промпт</button></div><pre><code class="language-text">Сделай [сайт / лендинг / страницу] сразу в коде по брифу из inbox.
+Для кого: [аудитория]. Главное действие посетителя: [например, оставить заявку].
+Характер: [3–4 слова, например «спокойный, дорогой, без корпоративности»].
+Референсы: [ссылка — что берём: структуру / шрифты / цвет / фото / анимацию].
+Не хочу видеть: [чего избегать].
+Нельзя менять: [тексты, логотип, порядок разделов].
+
+Выпиши мои слова из брифа и что каждое из них даёт на экране. Предложи одно
+направление: идея, шрифты, цвета, порядок секций и один запоминающийся момент.
+Сделай первый экран для компьютера и телефона, покажи и дождись ответа.
+Отзывы, цифры и цены не придумывай: чего нет, пометь заглушкой.
+</code></pre></div>
+<p><strong>Что должно получиться:</strong> Сначала первый экран. После твоего «да» — остальные
+секции. Не нравится направление — скажи, что именно мимо (шрифт, цвет, настроение,
+композиция): так правка точнее, чем «сделай по-другому».</p>
+<p>Нужны варианты, а не одно направление:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 1б. Сделать сайт сразу в коде по брифу">Копировать промпт</button></div><pre><code class="language-text">Сделай три разных варианта первого экрана по этому брифу. Каждый — со своей
+идеей, а не со сменой цветов. Покажи рядом, выберу я.
+</code></pre></div>
+</div></details><details class="topic" id="topic-40b383851c" data-group="start" data-prompt="true"><summary><h3 class="topic-title"><span class="prompt-number">Промпт 1в. </span><span class="prompt-name">Сверстать дизайн из проекта Light</span></h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p><strong>Когда использовать:</strong> Дизайн делали в Figma в проекте Light, он утверждён, и
+пора верстать.</p>
+<p><strong>Что приложить:</strong> Полный путь к папке проекта Light. Открой при этом копию
+Site Starter, а не сам Light.</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 1в. Сверстать дизайн из проекта Light">Копировать промпт</button></div><pre><code class="language-text">Сверстай сайт по дизайну из проекта [полный путь к папке].
+Факты и ссылки на кадры возьми из его памяти. В той папке ничего не меняй.
+</code></pre></div>
+<p><strong>Что должно получиться:</strong> Бриф, ссылки на утверждённые кадры и дизайн-правила
+перенесены в новый проект, дальше вёрстка идёт как в промпте 1.</p>
 </div></details><details class="topic" id="topic-6934ed037c" data-group="start" data-prompt="false"><summary><h3 class="topic-title">Промпты для дальнейшей работы</h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p>Каждый раз открывай <strong>папку конкретного сайта</strong>, а не папку шаблона.
 Ниже — промпты для обычных ситуаций. Отправляй только подходящий.</p>
 </div></details><details class="topic" id="topic-3fe94ce63c" data-group="start" data-prompt="true"><summary><h3 class="topic-title"><span class="prompt-number">Промпт 4а. </span><span class="prompt-name">Подготовить изображения и шрифты</span></h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p><strong>Когда использовать:</strong> Есть фотографии, логотипы и шрифты, которые нужно правильно подключить.</p>
-<p><strong>Что приложить:</strong> Папку с оригиналами и макет, где видно их использование.</p>
-<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 4а. Подготовить изображения и шрифты">Копировать промпт</button></div><pre><code class="language-text">Подготовь материалы из [папка] для страниц [список].
+<p><strong>Что приложить:</strong> Оригиналы в <code>inbox/</code> и макет, где видно их использование.</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 4а. Подготовить изображения и шрифты">Копировать промпт</button></div><pre><code class="language-text">Подготовь материалы из [inbox или другая папка] для страниц [список].
 Используй предоставленные оригиналы. Проверь шрифты, начертания, качество
 изображений и нужные обрезки по утверждённому макету [ссылка].
-Сохрани рабочие файлы по правилам проекта и обнови design/assets.json:
+Оригиналы положи в materials/images, лёгкие версии для сайта сделай через
+npm run images. Обнови design/assets.json:
 откуда взят каждый материал, где он используется, что является временной
 заменой. Не меняй геометрию логотипов и SVG. Если оригинала нет, обозначь
 нехватку; не выдавай похожий шрифт или картинку за точное совпадение.
@@ -648,9 +811,9 @@ Figma. На этом шаге агент изучает оформление и 
 <td>Читает <code>AGENTS.md</code> сам</td>
 </tr>
 <tr>
-<td>4 навыка шаблона</td>
+<td>7 навыков Site Starter</td>
 <td>Находит сам в <code>.claude/skills/</code></td>
-<td>Читает их по пути, как сказано в <code>AGENTS.md</code></td>
+<td>Находит сам в <code>.agents/skills/</code> (это те же файлы)</td>
 </tr>
 <tr>
 <td>Общие навыки (<code>better-*</code>, <code>gsap-*</code> и другие)</td>
@@ -659,7 +822,7 @@ Figma. На этом шаге агент изучает оформление и 
 </tr>
 <tr>
 <td>Figma</td>
-<td>figma-console + Figma Desktop с плагином Desktop Bridge; запасные — figwright, затем figma-bridge, затем официальный Figma MCP</td>
+<td>figma-console + Figma Desktop с плагином Figma Desktop Bridge; если не отвечает, официальный Figma MCP</td>
 <td>То же, если они подключены в Codex</td>
 </tr>
 <tr>
@@ -679,6 +842,10 @@ Figma. На этом шаге агент изучает оформление и 
 </tr>
 </tbody>
 </table>
+<p>Правила и навыки лежат внутри самого проекта, поэтому оба агента работают
+по одним и тем же. Навык правится в одном месте, в <code>.agents/skills/</code>; копию для
+Claude обновляет команда <code>npm run sync:skills</code>. Если забыть, <code>npm run check</code>
+об этом скажет.</p>
 <p>Если чего-то из таблицы на компьютере нет, агент продолжит по правилам
 проекта и скажет, что было недоступно. История чата между Claude и Codex
 не переносится: перед сменой сохраняй состояние промптом 2а.</p>
@@ -688,18 +855,22 @@ Figma. На этом шаге агент изучает оформление и 
 <li>Git и GitHub CLI (<code>gh</code>, программа для работы с GitHub из командной
 строки) с входом в твой аккаунт — тогда агент сможет создавать
 репозитории клиентов.</li>
-<li>Figma Desktop и подключение figma-console с плагином Desktop Bridge.</li>
+<li>Figma Desktop и подключение figma-console с плагином <strong>Figma Desktop
+Bridge</strong> (в Figma: Plugins → Development).</li>
 <li>Подключение chrome_devtools (браузер, которым управляет агент).</li>
-<li>Общие навыки: <code>better-layout</code>, <code>better-typography</code>, <code>better-colors</code>,
-<code>better-writing</code>, <code>better-ui</code>, <code>accessibility</code>, <code>gsap-react</code>, <code>gsap-core</code>,
-<code>gsap-scrolltrigger</code>, <code>gsap-plugins</code>, <code>gsap-utils</code>, <code>variant</code>, <code>break</code>,
-<code>explain-interface</code>, <code>interface-review</code>.</li>
+<li>Общие навыки. Для сайтов: <code>build-awwwards-quality-sites</code>,
+<code>frontend-design</code>, <code>impeccable</code>, <code>find-cool-sites-references</code>, группы
+<code>better-*</code> и <code>gsap-*</code>. Для Light: <code>figma-page-from-system</code>, <code>tidy-project</code>.
+По твоей просьбе: <code>variant</code>, <code>break</code>, <code>explain-interface</code>,
+<code>interface-review</code>, <code>video-feedback</code>, <code>client-review-comments</code>.</li>
 </ol>
+<p>Пункты 1 и 4 нужны только для сайтов. Light ничего устанавливать не просит:
+для него хватит агента, а для дизайна — ещё Figma Desktop с плагином.</p>
 <p>Навыки и общие правила одинаковые на всех компьютерах. Их источник —
 приватный репозиторий <a href="https://github.com/maksymm-ops/max-agent-skills">max-agent-skills</a>:
 копия твоей настройки Claude. Codex ставит из него то же самое по
 инструкции <code>CODEX-SETUP.md</code>. Полный комплект (шаблон, навыки, гайд) для
-переноса лежит в папке <code>F:\.Projects\Site Starter</code>: <code>Claude/</code> и <code>Codex/</code>.</p>
+переноса лежит в папке <code>F:\.Projects\_Service\Site Starter</code>: <code>Claude/</code> и <code>Codex/</code>.</p>
 <p>Проверку можно поручить агенту:</p>
 <div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Подготовить компьютер один раз">Копировать промпт</button></div><pre><code class="language-text">Проверь, готов ли этот компьютер к работе со стартером сайтов: Node.js,
 npm, Git, вход в gh, подключения figma-console и chrome_devtools и общие
@@ -717,7 +888,53 @@ npm, Git, вход в gh, подключения figma-console и chrome_devtool
 забери свежую версию, покажи, что изменилось, и установи изменения.
 Сделай резервные копии. Отвечай по-русски, коротко.
 </code></pre></div>
-</div></details></section><section class="topic-group" id="group-context"><h2>Контекст и перенос</h2><details class="topic" id="topic-c6c6f1ddaa" data-group="context" data-prompt="false"><summary><h3 class="topic-title">Куда попадает информация</h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><table>
+</div></details></section><section class="topic-group" id="group-context"><h2>Контекст и перенос</h2><details class="topic" id="topic-6adfbe12d1" data-group="context" data-prompt="true"><summary><h3 class="topic-title">Короткие команды</h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p>Работают в обоих паках. Пиши их обычным сообщением в чате проекта.</p>
+<table>
+<thead>
+<tr>
+<th>Напиши</th>
+<th>Что сделает агент</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>«Принято»</td>
+<td>Запишет результат в память проекта и предложит новый чат для следующей задачи</td>
+</tr>
+<tr>
+<td>«Запомни: …»</td>
+<td>Запишет факт, правило или решение в нужный файл</td>
+</tr>
+<tr>
+<td>«Устарело: …»</td>
+<td>Уберёт или пометит неактуальное</td>
+</tr>
+<tr>
+<td>«Разбери inbox»</td>
+<td>Разложит новые файлы по местам и покажет, чего не хватает и что противоречит</td>
+</tr>
+<tr>
+<td>«Покажи список Found»</td>
+<td>Покажет, что он нашёл по дороге и отложил до твоего решения</td>
+</tr>
+<tr>
+<td>«Где мы сейчас?»</td>
+<td>Коротко: что готово, что в работе, что дальше</td>
+</tr>
+<tr>
+<td>«Сохрани сессию в файлы проекта»</td>
+<td>Пройдёт по всем файлам памяти и обновит их</td>
+</tr>
+</tbody>
+</table>
+<p>Если агент понял что-то неправильно:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Короткие команды">Копировать промпт</button></div><pre><code class="language-text">Ты неправильно понял: [что именно]. Исправь в памяти и скажи, что ещё
+на этом было построено.
+</code></pre></div>
+<p>Разобрать отложенное:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Короткие команды">Копировать промпт</button></div><pre><code class="language-text">Покажи список Found. Беру: [номера]. Остальное убери.
+</code></pre></div>
+</div></details><details class="topic" id="topic-c6c6f1ddaa" data-group="context" data-prompt="false"><summary><h3 class="topic-title">Куда попадает информация</h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><table>
 <thead>
 <tr>
 <th>Что это</th>
@@ -727,13 +944,23 @@ npm, Git, вход в gh, подключения figma-console и chrome_devtool
 </thead>
 <tbody>
 <tr>
+<td>Всё новое от клиента</td>
+<td><code>inbox/</code></td>
+<td>Складываешь ты, разбирает агент. В Git не попадает.</td>
+</tr>
+<tr>
+<td>Оригиналы картинок и референсы после разбора</td>
+<td><code>materials/images/</code>, <code>materials/refs/</code></td>
+<td>Только на твоём компьютере, в Git не попадают.</td>
+</tr>
+<tr>
 <td>Задача, страницы, язык, источники, неизвестное</td>
 <td><code>design/brief.md</code></td>
 <td>Это рабочий бриф, а не готовая страница.</td>
 </tr>
 <tr>
 <td>Изображения, шрифты и их происхождение</td>
-<td><code>design/assets.json</code>; сами файлы в <code>public/assets/</code></td>
+<td><code>design/assets.json</code>; лёгкие файлы для сайта в <code>public/assets/</code></td>
 <td>Указывается, что взято из Figma, а что создано или заменено.</td>
 </tr>
 <tr>
@@ -745,6 +972,16 @@ npm, Git, вход в gh, подключения figma-console и chrome_devtool
 <td>Важные решения и отклонения от макета</td>
 <td><code>design/decisions.md</code></td>
 <td>Например, округление размеров или замена недоступного шрифта.</td>
+</tr>
+<tr>
+<td>Заметка об отдельной странице</td>
+<td><code>design/pages/&lt;страница&gt;.md</code></td>
+<td>Появляется на сайтах из нескольких страниц; агент читает только нужную.</td>
+</tr>
+<tr>
+<td>Название сайта, адрес, язык, показ в поиске</td>
+<td><code>src/lib/site.ts</code></td>
+<td>До выпуска сайт закрыт от поисковиков, открываем в день выпуска.</td>
 </tr>
 <tr>
 <td>Общие цвета, шрифты, размеры текста и отступы</td>
@@ -780,8 +1017,9 @@ npm, Git, вход в gh, подключения figma-console и chrome_devtool
 </table>
 <p>Это <strong>встроенные места именно этого шаблона</strong>. Отдельной анкеты клиента,
 панели управления контентом или автоматического переноса сведений из
-документа на сайт здесь нет. Если у тебя большой объём исходных материалов,
-можно попросить агента создать отдельную папку для них и указать её в брифе.</p>
+документа на сайт здесь нет.</p>
+<p><strong>Важно про другой компьютер:</strong> <code>inbox/</code> и <code>materials/</code> в GitHub не уходят.
+Если переносишь проект через GitHub, скопируй эти две папки отдельно.</p>
 </div></details><details class="topic" id="topic-5d5267c70a" data-group="context" data-prompt="true"><summary><h3 class="topic-title"><span class="prompt-number">Промпт 2. </span><span class="prompt-name">Продолжить в новом чате</span></h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 2. Продолжить в новом чате">Копировать промпт</button></div><pre><code class="language-text">Продолжаем работу над этим сайтом. Прочитай AGENTS.md и design/status.md,
 остальные файлы design/ — только если они нужны для задачи. Если нет
 папки node_modules, выполни npm run setup. Кратко скажи,
@@ -840,15 +1078,15 @@ design/brief.md, design/decisions.md и карту системы, если он
 </code></pre></div>
 <p>После отчёта останови запущенные серверы сайта и Storybook, дождись
 завершения записи файлов и скопируй папку проекта со скрытыми папками.
-Нужны исходники, <code>design/</code>, материалы, <code>public/</code>, <code>tooling/</code>, <code>scripts/</code>,
-файлы инструкций, <code>package.json</code> и <code>package-lock.json</code>. Сохрани <code>.git</code>,
+Нужны исходники, <code>design/</code>, <code>inbox/</code>, <code>materials/</code>, <code>public/</code>, <code>scripts/</code>,
+<code>.agents/</code>, <code>.claude/</code>, файлы инструкций, <code>package.json</code> и <code>package-lock.json</code>. Сохрани <code>.git</code>,
 если нужна история изменений. Отчёты <code>verification/</code> и <code>site-audit/</code>
 тоже копируй, если на них ссылается заметка.</p>
 <p><strong>Для переноса действующего проекта не используй <code>npm run new-project</code>.</strong>
-Эта команда создаёт чистый новый проект и исключает, в частности, историю
-Git, отчёты, логи и файлы <code>.env</code>. При переносе через Git
-проверь отдельно файлы, которые не отслеживаются: шаблон исключает отчёты
-и часть локальных настроек из Git. Обычное копирование всей папки через SSD
+Эта команда создаёт чистый новый проект и исключает историю Git, отчёты,
+логи, файлы <code>.env</code> и всё из <code>inbox/</code> и <code>materials/</code>. При переносе через Git
+проверь отдельно файлы, которые не отслеживаются: шаблон исключает из Git
+<code>inbox/</code>, <code>materials/</code>, отчёты и часть локальных настроек. Обычное копирование всей папки через SSD
 переносит и их, если они есть и скрытые файлы тоже включены.</p>
 <p><code>node_modules</code>, <code>.next</code> и <code>storybook-static</code> — установленные пакеты и
 результаты сборки; переносить их необязательно, они создаются заново.
@@ -1014,7 +1252,7 @@ design/decisions.md, если принято новое важное решен�
 актуальную ветку, версию, что готово и следующий шаг. Сайт пока не меняй.
 </code></pre></div>
 <p><strong>Что должно получиться:</strong> Актуальная рабочая копия и восстановленный
-контекст. GitHub не переносит установленные программы, секретные настройки,
+контекст. Папки <code>inbox/</code> и <code>materials/</code> скопируй отдельно: их в GitHub нет. GitHub не переносит установленные программы, секретные настройки,
 подключения инструментов или историю чатов автоматически.</p>
 </div></details><details class="topic" id="topic-0037c37f0f" data-group="context" data-prompt="true"><summary><h3 class="topic-title"><span class="prompt-number">Промпт 18. </span><span class="prompt-name">Отменить конкретное неудачное изменение</span></h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p><strong>Когда использовать:</strong> Нужно вернуть старое меню или убрать неудачную
 правку, сохранив остальные изменения.</p>
@@ -1055,8 +1293,8 @@ design/decisions.md, если принято новое важное решен�
 [цвета, шрифт, заголовки, отступы, кнопки или ссылка на Figma].
 Сравни его с текущим src/styles/tokens.css и реальными компонентами.
 Обнови общие настройки, затем затронутые компоненты и их примеры в
-Storybook. Проверь, что изменение последовательно видно на всех страницах,
-в Storybook. Запиши важные отклонения в design/decisions.md.
+Storybook. Проверь, что изменение одинаково видно на всех страницах
+и в Storybook. Запиши важные отклонения в design/decisions.md.
 Если правило шаблона «шаг 8 пикселей» мешает утверждённому дизайну,
 сообщи конкретный конфликт и предложи решение.
 </code></pre></div>
@@ -1204,7 +1442,9 @@ Figma и сайтом этот гайд не подключает.</p>
 кнопки и результат сборки. Обнови design/brief.md, если изменилась
 структура сайта.
 </code></pre></div>
-</div></details><details class="topic" id="topic-33997f6706" data-group="pages" data-prompt="true"><summary><h3 class="topic-title"><span class="prompt-number">Промпт 6а. </span><span class="prompt-name">Собрать дополнительную страницу в Figma</span></h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p>Используй, когда сначала нужен редактируемый макет для согласования.</p>
+</div></details><details class="topic" id="topic-33997f6706" data-group="pages" data-prompt="true"><summary><h3 class="topic-title"><span class="prompt-number">Промпт 6а. </span><span class="prompt-name">Собрать дополнительную страницу в Figma</span></h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p>Используй, когда сначала нужен редактируемый макет для согласования.
+Если весь проект пока живёт в Figma, удобнее вести его в Light: там есть
+короткий промпт для такой страницы.</p>
 <div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 6а. Собрать дополнительную страницу в Figma">Копировать промпт</button></div><pre><code class="language-text">Собери макет страницы [название] в файле Figma [ссылка].
 Структура и тексты: [материалы]. Размеры экрана: [компьютер/телефон].
 Используй утверждённую дизайн-систему [ссылка на библиотеку/карту].
@@ -1271,6 +1511,7 @@ Figma и сайтом этот гайд не подключает.</p>
 <p><strong>Что приложить:</strong> Список элементов и пример поведения: например, спокойное появление без сильных перемещений.</p>
 <div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 6е. Настроить анимации">Копировать промпт</button></div><pre><code class="language-text">Настрой анимации для [элементы] на [страницы]: [описание или пример].
 Используй существующий GSAP и общие настройки движения проекта.
+Главный запоминающийся момент страницы: [какой / предложи один].
 Повторяющиеся эффекты вынеси в общий вариант анимации. Не добавляй движение
 остальным блокам без необходимости. Сохрани удобную обычную прокрутку на телефоне.
 Проверь клавиатуру и системный режим уменьшения движения: содержимое должно
@@ -1284,8 +1525,9 @@ Figma и сайтом этот гайд не подключает.</p>
 Сначала изучи существующее подключение. Если не хватает данных сервиса,
 запроси только их. Настрой проверку полей, состояние отправки, ошибку
 и подтверждение успеха после реального ответа сервиса. Исключи повторную
-отправку при нескольких нажатиях. Храни секретные ключи на стороне сервера
-по правилам проекта. Проверь отправку с согласованными тестовыми данными
+отправку при нескольких нажатиях, добавь защиту от спама. Храни секретные
+ключи на стороне сервера по правилам проекта; назови мне переменные, значения
+я впишу сам. Проверь отправку с согласованными тестовыми данными
 [данные], включая неудачный ответ. Запиши, куда приходит заявка.
 </code></pre></div>
 <p><strong>Что должно получиться:</strong> Рабочая отправка и честные сообщения о результате. Подключение сервиса — дополнительная работа, не готовая функция пака.</p>
@@ -1344,6 +1586,8 @@ Figma, сообщи об этом и подготовь список измен�
 Проверь итоговые сведения страниц и запиши, что зависит от выбора домена
 или публикации. Пока сайт не публикуй. Не обещай позиции в поиске.
 </code></pre></div>
+<p>Название сайта, адрес и разрешение на показ в поиске лежат в одном файле,
+<code>src/lib/site.ts</code>. Пока сайт не выпущен, он закрыт от поисковиков.</p>
 <p><strong>Что должно получиться:</strong> Сайт технически подготовлен к поиску и отправке
 ссылок. После публикации проверь настоящий адрес по промпту 10б; мессенджер
 может некоторое время показывать ранее сохранённую карточку.</p>
@@ -1363,8 +1607,48 @@ Figma, сообщи об этом и подготовь список измен�
 </code></pre></div>
 <p><strong>Что должно получиться:</strong> Понятная инструкция по поддержке и список
 необходимых доступов. Это дополняет сохранение контекста перед новым чатом.</p>
-</div></details></section><section class="topic-group" id="group-review"><h2>Проверка и публикация</h2><details class="topic" id="topic-1f951f9b87" data-group="review" data-prompt="true"><summary><h3 class="topic-title"><span class="prompt-number">Промпт 7. </span><span class="prompt-name">Проверить готовый сайт</span></h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 7. Проверить готовый сайт">Копировать промпт</button></div><pre><code class="language-text">Проверь текущий сайт перед сдачей. Выполни npm run check, npm run build и
-npm run build-storybook. Открой сайт и Storybook в браузере. Проверь все
+</div></details><details class="topic" id="topic-be8227623f" data-group="pages" data-prompt="true"><summary><h3 class="topic-title"><span class="prompt-number">Промпт 6н. </span><span class="prompt-name">Сделать следующую страницу в стиле готовой</span></h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p><strong>Когда использовать:</strong> Главная утверждена, нужны остальные страницы в том же
+стиле.</p>
+<p><strong>Что приложить:</strong> Название страницы, тексты и, если есть, вайрфрейм или кадр
+Figma.</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 6н. Сделать следующую страницу в стиле готовой">Копировать промпт</button></div><pre><code class="language-text">Сделай страницу [название] в стиле главной. Тексты и структура: [материалы].
+Сначала покажи, какие блоки берёшь готовые, а какие новые, и дождись «ок».
+Новый блок сначала добавь в общие компоненты и Storybook, потом ставь на страницу.
+</code></pre></div>
+<p>После последней страницы — один общий проход:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 6н. Сделать следующую страницу в стиле готовой">Копировать промпт</button></div><pre><code class="language-text">Пройди по всем страницам и проверь единообразие: уровни заголовков, отступы
+между секциями, карточки, фото, подписи кнопок. Покажи список расхождений,
+потом исправь.
+</code></pre></div>
+<p><strong>Страницы можно делать в нескольких чатах сразу</strong>, если каждый занят своей.
+Тогда начни каждый чат так:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 6н. Сделать следующую страницу в стиле готовой">Копировать промпт</button></div><pre><code class="language-text">Этот чат делает только страницу [название]. Шапку, подвал, кнопки, цвета и
+общие стили не трогай: пожелания к ним запиши в design/status.md → Found.
+</code></pre></div>
+</div></details><details class="topic" id="topic-c531ad89f2" data-group="pages" data-prompt="true"><summary><h3 class="topic-title"><span class="prompt-number">Промпт 6о. </span><span class="prompt-name">Разобрать правки из видео</span></h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p><strong>Когда использовать:</strong> Клиент или лид прислал правки в Loom или записи экрана.</p>
+<p><strong>Что приложить:</strong> Ссылку или файл видео и страницу, к которой оно относится.</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 6о. Разобрать правки из видео">Копировать промпт</button></div><pre><code class="language-text">Правки в видео: [ссылка или файл]. Страница: [ссылка на кадр или адрес].
+Разбери его в список с таймкодами: что, где, в Figma или в коде, что неясно.
+Сначала покажи список, ничего не меняй.
+</code></pre></div>
+<p>Потом:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 6о. Разобрать правки из видео">Копировать промпт</button></div><pre><code class="language-text">Беру пункты [номера]. Внеси их и проверь только то, что менял.
+</code></pre></div>
+<p><strong>Что должно получиться:</strong> Пронумерованный список правок. Агент берёт
+расшифровку и несколько кадров, а не смотрит всё видео, поэтому выходит дёшево.
+Работает через общий навык <code>video-feedback</code>.</p>
+</div></details><details class="topic" id="topic-0fe5470d6e" data-group="pages" data-prompt="true"><summary><h3 class="topic-title"><span class="prompt-number">Промпт 6п. </span><span class="prompt-name">Улучшить готовую страницу</span></h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p><strong>Когда использовать:</strong> Страница работает, но выглядит слабо или шаблонно.</p>
+<p><strong>Что приложить:</strong> Адрес страницы и что именно смущает, если можешь назвать.</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 6п. Улучшить готовую страницу">Копировать промпт</button></div><pre><code class="language-text">Страница [адрес] работает, но выглядит [слабо / шаблонно / перегруженно].
+Используй навык impeccable. Сначала назови 3–5 главных причин и что предлагаешь
+по каждой. Тексты, порядок разделов и бренд не меняй. После моего «ок» исправь
+за один проход и покажи до и после.
+</code></pre></div>
+<p><strong>Что должно получиться:</strong> Понятные причины, а не «сделал красивее», и одна
+порция правок вместо бесконечных кругов.</p>
+</div></details></section><section class="topic-group" id="group-review"><h2>Проверка и публикация</h2><details class="topic" id="topic-1f951f9b87" data-group="review" data-prompt="true"><summary><h3 class="topic-title"><span class="prompt-number">Промпт 7. </span><span class="prompt-name">Проверить готовый сайт</span></h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 7. Проверить готовый сайт">Копировать промпт</button></div><pre><code class="language-text">Проверь текущий сайт перед сдачей по навыку verify-site, целиком:
+npm run check, npm run build, npm run build-storybook и npm run check:site
+на запущенном сайте. Открой сайт и Storybook в браузере. Проверь все
 разделы на компьютере и телефоне, реальные ссылки и кнопки, шрифты и
 изображения, анимации и управление с клавиатуры. Сравни сайт с основным
 макетом каждой страницы на той же ширине экрана. Если у страницы нет
@@ -1415,13 +1699,25 @@ site-audit/. Начни с ошибок, мешающих пользоватьс
 необходимости. После правок повтори проверки и в браузере проверь именно
 те места, где были ошибки. Сообщи, какие замечания закрыты и что осталось.
 </code></pre></div>
-</div></details><details class="topic" id="topic-38918d09a6" data-group="review" data-prompt="true"><summary><h3 class="topic-title"><span class="prompt-number">Промпт 10. </span><span class="prompt-name">Подготовить публикацию</span></h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 10. Подготовить публикацию">Копировать промпт</button></div><pre><code class="language-text">Подготовь этот сайт к публикации. Проверь обе сборки, итоговые тексты,
-ссылки, изображения и настройки сайта. Объясни простыми словами, что
-нужно для размещения в интернете, какие доступы или решения нужны от
-меня и как проверить результат после публикации. Пока ничего не публикуй.
+</div></details><details class="topic" id="topic-38918d09a6" data-group="review" data-prompt="true"><summary><h3 class="topic-title"><span class="prompt-number">Промпт 10. </span><span class="prompt-name">Подготовить публикацию</span></h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p>Коротко:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 10. Подготовить публикацию">Копировать промпт</button></div><pre><code class="language-text">Подготовь сайт к выпуску: проверь формы, ссылки, картинки, SEO и покажи,
+что ещё мешает. Пока ничего не публикуй.
+</code></pre></div>
+<p>Подробнее:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 10. Подготовить публикацию">Копировать промпт</button></div><pre><code class="language-text">Подготовь этот сайт к публикации по навыку launch-site. Проверь обе сборки,
+итоговые тексты, ссылки, изображения, иконку сайта, картинку для ссылок
+и название в src/lib/site.ts. Выполни npm run check:site с ключом --launch
+и исправь найденное. Скажи, нужны ли баннер cookies и перенаправления со
+старых адресов. Объясни простыми словами, что нужно для размещения в интернете,
+какие доступы или решения нужны от меня и как проверить результат после
+публикации. Пока ничего не публикуй.
 </code></pre></div>
 <p>Когда выбраны место размещения, домен и доступы, можно отдельно попросить
 агента выполнить публикацию. Шаблон сам не размещает сайт в интернете.</p>
+<p><strong>Реши заранее, до сборки страниц:</strong> кто будет менять контент после выпуска,
+куда приходят заявки с формы, нужны ли поиск, фильтры, карта или несколько
+языков, кто платит за домен и хостинг. От этого зависят и сроки, и устройство
+сайта.</p>
 </div></details><details class="topic" id="topic-45eedc7162" data-group="review" data-prompt="true"><summary><h3 class="topic-title"><span class="prompt-number">Промпт 10а. </span><span class="prompt-name">Показать клиенту рабочую версию</span></h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p><strong>Когда использовать:</strong> Сайт ещё согласовывается, но клиенту нужна ссылка, открывающаяся с его компьютера.</p>
 <p><strong>Что приложить:</strong> Нужную версию проекта и сервис для предварительной публикации, если уже выбран.</p>
 <div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 10а. Показать клиенту рабочую версию">Копировать промпт</button></div><pre><code class="language-text">Опубликуй рабочую версию [версия проекта] для согласования на [сервис].
@@ -1432,7 +1728,15 @@ site-audit/. Начни с ошибок, мешающих пользоватьс
 изображения, шрифты и действия. Дай клиентскую ссылку и перечисли известные
 незавершённые места. Адрес localhost не подходит для отправки клиенту.
 </code></pre></div>
-<p><strong>Что должно получиться:</strong> Доступная клиенту ссылка на рабочую версию. Нужны отдельный сервис размещения и доступ к нему.</p>
+<p><strong>Что должно получиться:</strong> Доступная клиенту ссылка на рабочую версию. Нужны отдельный сервис размещения и доступ к нему.
+Ссылку может открыть любой, у кого она есть: не показывай там то, что нельзя показывать всем.</p>
+<p>Чтобы клиент оставлял комментарии прямо на странице, как в Figma, есть общий
+навык <code>client-review-comments</code>:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 10а. Показать клиенту рабочую версию">Копировать промпт</button></div><pre><code class="language-text">Подключи комментарии клиента к рабочей версии [ссылка]. На основном сайте их быть не должно.
+</code></pre></div>
+<p>Потом:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 10а. Показать клиенту рабочую версию">Копировать промпт</button></div><pre><code class="language-text">Выгрузи комментарии клиента списком правок.
+</code></pre></div>
 </div></details><details class="topic" id="topic-8374e3f7dc" data-group="review" data-prompt="true"><summary><h3 class="topic-title"><span class="prompt-number">Промпт 10б. </span><span class="prompt-name">Проверить опубликованный сайт</span></h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p><strong>Когда использовать:</strong> Сайт уже размещён: локальная проверка не подтверждает, что всё работает по публичному адресу.</p>
 <p><strong>Что приложить:</strong> Адрес сайта, важные страницы и согласованные тестовые данные для формы.</p>
 <div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 10б. Проверить опубликованный сайт">Копировать промпт</button></div><pre><code class="language-text">Проверь опубликованный сайт [URL] в браузере.
@@ -1571,6 +1875,14 @@ site-audit/. Начни с ошибок, мешающих пользоватьс
 <td>Отдельный каталог настоящих элементов сайта и их состояний.</td>
 </tr>
 <tr>
+<td>Токены (в дизайне)</td>
+<td>Общие настройки вида: цвета, шрифты, отступы. Поменял в одном месте — изменилось на всём сайте.</td>
+</tr>
+<tr>
+<td>Токены (у агента)</td>
+<td>Мера объёма текста, который агент прочитал и написал. Чем длиннее чат, тем дороже каждый следующий шаг.</td>
+</tr>
+<tr>
 <td>Навык</td>
 <td>Файл с инструкцией для агента, как делать определённую работу. Агент читает его только на нужном этапе.</td>
 </tr>
@@ -1589,6 +1901,14 @@ site-audit/. Начни с ошибок, мешающих пользоватьс
 <tr>
 <td>AGENTS.md / CLAUDE.md</td>
 <td>Правила проекта для агента. Codex читает <code>AGENTS.md</code>, Claude — <code>CLAUDE.md</code>, который подключает тот же <code>AGENTS.md</code>.</td>
+</tr>
+<tr>
+<td><code>inbox/</code></td>
+<td>Папка в проекте, куда ты складываешь всё новое от клиента. Агент разбирает её по твоей просьбе.</td>
+</tr>
+<tr>
+<td>Заглушка</td>
+<td>Подписанное место под недостающий материал, например «отзыв клиента — нужен текст». Агент ставит её вместо выдуманных фактов.</td>
 </tr>
 <tr>
 <td><code>?static</code></td>
@@ -1687,8 +2007,8 @@ site-audit/. Начни с ошибок, мешающих пользоватьс
 </div></details><details class="topic" id="topic-a689dcbe7b" data-group="reference" data-prompt="false"><summary><h3 class="topic-title">Какие навыки входят в комплект</h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p>«Навык» здесь — файл с инструкциями для агента: <strong>как выполнить
 определённый вид работы</strong>. Это не кнопка на сайте и не отдельная
 программа, которой нужно учиться тебе. Агент читает навык только на том
-этапе, где он нужен.</p>
-<p><strong>4 навыка самого шаблона</strong> (лежат в проекте, в <code>.claude/skills/</code>):</p>
+этапе, где он нужен, и выбирает его сам.</p>
+<p><strong>7 навыков Site Starter</strong> (лежат в проекте, одинаковые для Claude и Codex):</p>
 <table>
 <thead>
 <tr>
@@ -1698,16 +2018,28 @@ site-audit/. Начни с ошибок, мешающих пользоватьс
 </thead>
 <tbody>
 <tr>
-<td><code>reference-site</code></td>
-<td>Как собрать сайт по Figma или скриншоту.</td>
+<td><code>build-from-reference</code></td>
+<td>Собрать сайт по Figma или скриншоту, сделать следующую страницу по утверждённой.</td>
 </tr>
 <tr>
-<td><code>starter-components</code></td>
-<td>Общие стили, компоненты, Storybook и проверка перед сдачей.</td>
+<td><code>build-from-brief</code></td>
+<td>Придумать дизайн и сверстать сразу в коде, когда есть только бриф.</td>
+</tr>
+<tr>
+<td><code>components-storybook</code></td>
+<td>Общие цвета, шрифты, компоненты и их каталог Storybook.</td>
 </tr>
 <tr>
 <td><code>gsap-next-motion</code></td>
-<td>Анимации шаблона: плавная прокрутка, появление блоков, кнопки.</td>
+<td>Анимации: плавная прокрутка, появление блоков, кнопки.</td>
+</tr>
+<tr>
+<td><code>verify-site</code></td>
+<td>Проверка перед словом «готово»: сборка, ссылки, экраны, ошибки.</td>
+</tr>
+<tr>
+<td><code>launch-site</code></td>
+<td>Формы, панель для клиента (CMS), SEO, cookies, ссылка клиенту, выпуск.</td>
 </tr>
 <tr>
 <td><code>site-audit</code></td>
@@ -1715,21 +2047,34 @@ site-audit/. Начни с ошибок, мешающих пользоватьс
 </tr>
 </tbody>
 </table>
-<p><strong>Общие навыки</strong> берутся из твоей глобальной настройки, а не из шаблона:
-<code>better-layout</code>, <code>better-typography</code>, <code>better-colors</code>, <code>better-writing</code>,
-<code>better-ui</code> (расположение, шрифты, цвета, тексты, детали), <code>accessibility</code>
-(доступность) и навыки GSAP. <code>variant</code> (варианты блока), <code>break</code>
-(проверка в сложных условиях), <code>explain-interface</code> (разбор эффекта) и
-<code>interface-review</code> запускаются только по твоей прямой просьбе.</p>
+<p><strong>Навык Light:</strong> <code>figma-sections</code> — как рисовать секции и страницы в Figma из
+стилей и компонентов самого файла. В паре с ним работает общий навык
+<code>figma-page-from-system</code>.</p>
+<p><strong>Общие навыки</strong> берутся из твоей глобальной настройки, а не из пака:</p>
+<ul>
+<li><code>build-awwwards-quality-sites</code> — новый сайт или лендинг, <code>frontend-design</code> —
+экраны приложений, <code>impeccable</code> — улучшить готовое;</li>
+<li><code>find-cool-sites-references</code> — примеры из твоей библиотеки;</li>
+<li><code>better-*</code> — расположение, шрифты, цвета, тексты, детали, доступность;</li>
+<li><code>gsap-*</code> — анимации.</li>
+</ul>
+<p><code>variant</code> (варианты блока), <code>break</code> (проверка в сложных условиях),
+<code>explain-interface</code> (разбор эффекта) и <code>interface-review</code> запускаются только
+по твоей прямой просьбе. Если общих навыков на компьютере нет, пак работает и
+без них, агент об этом скажет.</p>
 <p>Навыки <strong>не подключают автоматически</strong> твой аккаунт Figma, генератор
 изображений или хостинг. Для этих действий нужен отдельный доступ.</p>
 </div></details><details class="topic" id="topic-af64911bc9" data-group="reference" data-prompt="true"><summary><h3 class="topic-title">Что шаблон делает по умолчанию</h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p>Если не сказать иначе, агент сделает так:</p>
 <ul>
-<li><strong>Анимации:</strong> плавная прокрутка на компьютере, заголовки и блоки
-«выезжают» снизу, у кнопок поднимается заливка, текст прокручивается,
-стрелка уезжает. На телефоне прокрутка обычная — это не ошибка. Если в
-системе включено «уменьшение движения», анимаций нет. Хочешь спокойнее —
-напиши в промпте.</li>
+<li><strong>Анимации:</strong> плавная прокрутка на компьютере и живые кнопки и ссылки есть
+всегда. «Выезжают» только первый экран и несколько главных блоков, плюс один
+запоминающийся момент на страницу. Остальное спокойно: когда одинаково
+двигается всё, сайт выглядит как шаблон. На телефоне прокрутка обычная — это
+не ошибка. Если в системе включено «уменьшение движения», анимаций нет.
+Хочешь спокойнее или живее — напиши в промпте.</li>
+<li><strong>Несостыковки в макете:</strong> перед кодом агент показывает короткий список, что
+в дизайне не сходится (разные отступы у одинаковых блоков, H1 на одной
+странице и H3 на другой), и что он возьмёт. Ошибки макета он не копирует.</li>
 <li><strong>Заголовки:</strong> все заголовки одного уровня на сайте одинаковые. Если в
 макете два разных размера H2, шаблон сведёт их к одному или уточнит,
 не другой ли это уровень.</li>
@@ -1741,16 +2086,22 @@ site-audit/. Начни с ошибок, мешающих пользоватьс
 <code>desktop-1440.png</code>, <code>mobile-390.png</code>. Скриншот с ретина-экрана в 2 раза
 больше — скрипт это учтёт и предупредит, если ширины не сходятся.
 Недостающие фото агент сделает только «похожими», оригиналы лучше прислать.</li>
+<li><strong>Картинки:</strong> оригиналы лежат в <code>materials/images/</code>, на сайт идут лёгкие
+копии WebP (<code>npm run images</code>). Слишком тяжёлую картинку проверка не пропустит.</li>
+<li><strong>Честный контент:</strong> отзывы, цифры, цены и логотипы клиентов агент не
+придумывает. Чего нет — подписанная заглушка и строка в отчёте.</li>
 <li><strong>Проверка:</strong> агент сравнивает с макетом по цифрам на ширине макета и на
 1440, 768, 390 и 320 px. Для снимков открывает страницу с <code>?static</code> —
-так анимации не прячут текст.</li>
+так анимации не прячут текст. Команда <code>npm run check:site</code> сама обходит
+запущенный сайт: ошибки, мёртвые ссылки, заголовки, забытые заглушки.
+Объём проверки зависит от правки: для опечатки весь сайт не гоняется.</li>
 <li><strong>Кнопки:</strong> форма меняется настройками (круглые, без стрелки, акцентные),
 без переписывания кода.</li>
 <li><strong>Критерии приёмки:</strong> перед сборкой агент записывает в бриф 3–7 пунктов
 «готово, когда…» и перед сдачей проверяет каждый с доказательством.
 Формы проверяет и с ошибками: неверный email, пустое и очень длинное поле,
-двойное нажатие, сбой сервера. Если есть формы, вход или оплата — перед
-выпуском делает проверку безопасности. Упрощения и долги не прячет: пишет
+двойное нажатие, сбой сервера. Если есть вход, оплата или личные данные,
+перед выпуском попроси отдельную проверку безопасности. Упрощения и долги не прячет: пишет
 их в <code>status.md</code> для тебя.</li>
 <li><strong>Короткое интервью на старте:</strong> для нового сайта или большой новой
 части агент сначала задаёт до 5 вопросов (цель, аудитория, что нельзя
@@ -1817,14 +2168,26 @@ site-audit/. Начни с ошибок, мешающих пользоватьс
 Реализацию обновления начнём после выбора конкретных изменений.
 </code></pre></div>
 <p><strong>Что должно получиться:</strong> План выборочного обновления. Изменения исходного шаблона автоматически в клиентский проект не попадают.</p>
+<p><strong>Если проект создан до 28 декабря 2026 года</strong>, в нём первая версия пака. Она
+рабочая, переводить старые сайты не обязательно. Полезнее всего взять из новой
+команды <code>check:site</code> и <code>images</code>, навыки <code>verify-site</code> и <code>launch-site</code>. Старая
+версия шаблона сохранена меткой <code>v1</code> в его репозитории.</p>
+<p>Для проекта на Light:</p>
+<div class="copy-block prompt"><div class="copy-bar"><span>Готовый промпт</span><button type="button" class="copy-button" disabled aria-label="Копировать промпт: Промпт 12. Проверить обновление пака для старого проекта">Копировать промпт</button></div><pre><code class="language-text">Обнови правила этого проекта из свежего light-starter
+(https://github.com/maksymm-ops/light-starter): обнови AGENTS.md, CLAUDE.md,
+.claude/*.md и .claude/skills/. Карточку стиля и раздел Project rules в AGENTS.md
+сохрани, противоречия с новыми правилами покажи мне. Память проекта и папки
+с материалами не трогай. Покажи, что изменилось в правилах.
+</code></pre></div>
 </div></details><details class="topic" id="topic-75d4238e6e" data-group="reference" data-prompt="false"><summary><h3 class="topic-title">Ежедневный короткий порядок</h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><ol>
-<li>Открой папку <strong>этого клиента</strong> в Claude Code или Codex.</li>
-<li>Дай новую задачу и её источник: макет, текст клиента или референс.</li>
+<li>Открой папку <strong>этого клиента</strong> в Claude Code или Codex, новый чат.</li>
+<li>Новые файлы положи в <code>inbox/</code>.</li>
+<li>Дай одну задачу и её источник: макет, текст клиента или референс.</li>
 <li>Уточни, утверждены ли новые сведения или это пока идея.</li>
-<li>Попроси обновить нужные файлы <strong>и видимый сайт</strong>, если информация должна
-появиться на страницах.</li>
 <li>Посмотри результат в браузере. Для повторяющихся элементов открой
 Storybook.</li>
+<li>Всё хорошо — напиши «Принято». Агент обновит память, следующую задачу
+начинай в новом чате.</li>
 <li>Перед сдачей попроси выполнить промпт проверки. Отдельный аудит и
 публикацию заказывай отдельно.</li>
 </ol>
@@ -1833,16 +2196,60 @@ Storybook.</li>
 <code>npm run storybook</code> в двух отдельных терминалах. <code>localhost</code> означает,
 что ты открываешь локальный просмотр; сам запуск не публикует сайт
 в интернете.</p>
+</div></details><details class="topic" id="topic-4f6df28a6d" data-group="reference" data-prompt="false"><summary><h3 class="topic-title">Как тратить меньше токенов</h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><ul>
+<li><strong>Один результат — один чат.</strong> Каждый следующий шаг заново тянет всю историю
+чата, поэтому длинный чат дороже нескольких коротких. Память лежит в файлах
+проекта, новый чат ничего не теряет.</li>
+<li><strong>Модель под задачу (Claude).</strong> Мелкие правки, разбор <code>inbox/</code>, учёт — Haiku.
+Вёрстка, секции в Figma, правки — Sonnet. Новое направление дизайна, план,
+сложная ошибка — Opus. Модель выбирай в начале чата, а не посередине.</li>
+<li><strong>Давай точный адрес.</strong> «Поправь отступ в блоке цен на странице Pricing»
+дешевле, чем «что-то не так на сайте».</li>
+<li><strong>Ссылка на кадр, а не на весь файл Figma.</strong> Так агент не читает лишнее.</li>
+<li><strong>Правки — одним списком</strong>, а не десятью сообщениями.</li>
+<li><strong>Не проси проверить всё после каждой мелочи.</strong> Полная проверка нужна после
+новой страницы и перед сдачей.</li>
+<li><strong>Видео с правками — через промпт 6о</strong>: по расшифровке, а не покадрово.</li>
+<li><strong>Принятое закрывай словом «Принято».</strong> Иначе следующий чат будет заново
+разбираться, что утверждено.</li>
+</ul>
+</div></details><details class="topic" id="topic-4663fcb25b" data-group="reference" data-prompt="false"><summary><h3 class="topic-title">Частые вопросы</h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p><strong>Нужно ли в новом чате пересказывать проект?</strong> Нет. Агент сам читает
+<code>design/status.md</code> в Site Starter или <code>PROJECT.md</code> в Light. Просто напиши задачу.</p>
+<p><strong>Агент задаёт много вопросов. Это нормально?</strong> До пяти на старте — да, и только
+те, что меняют результат. Не знаешь ответа — скажи: «Реши сам и отметь как
+предложение».</p>
+<p><strong>Можно без Figma?</strong> Да, промпт 1б. Агент сделает дизайн сразу в коде.</p>
+<p><strong>Почему в макете 23 пикселя, а на сайте 24?</strong> Пак держит шаг 8 пикселей. Нужно
+точь-в-точь — промпт 5г.</p>
+<p><strong>Почему вместо отзыва на странице заглушка?</strong> Текста не было в материалах, а
+выдумывать отзывы агент не должен. Пришли текст — он заменит.</p>
+<p><strong>Почему скриншот страницы пустой?</strong> Анимация ещё не показала блоки. Открой
+страницу с <code>?static</code> в конце адреса.</p>
+<p><strong>Codex на Windows пишет EPERM при установке.</strong> Это ограничение его «песочницы».
+Разреши ему выполнить <code>npm run setup</code> с повышенными правами.</p>
+<p><strong>Агент нашёл проблему, но не исправил.</strong> Так задумано: он записал её в Found.
+Напиши «Покажи список Found» и скажи, что брать.</p>
+<p><strong>Клиентские файлы попадут на GitHub?</strong> <code>inbox/</code> и <code>materials/</code> — нет. Но картинки
+и тексты, которые уже стоят на сайте, — да, поэтому репозиторий клиента делай
+приватным.</p>
+<p><strong>Шаблон улучшился. Старые проекты обновятся сами?</strong> Нет, у каждого своя копия.
+Нужно — промпт 12.</p>
 </div></details><details class="topic" id="topic-9a24d07e9d" data-group="reference" data-prompt="false"><summary><h3 class="topic-title">Что важно помнить</h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><ul>
-<li>Макет Figma требует доступа агента (через figma-console) к конкретному файлу. Если figma-console не отвечает, агент попробует запасные подключения и скажет, какое использовал.</li>
-<li>При установке npm может писать о «уязвимостях» в инструментах сборки. Это известно и не влияет на сайт. Не запускай <code>npm audit fix --force</code>: он откатывает Next.js на старую версию. Наличие шаблона
-само этот доступ не создаёт.</li>
-<li>Демонстрационные салатовый цвет, шрифт Manrope и картинки нужно заменить
-для клиента.</li>
+<li>Макет Figma требует доступа агента (через figma-console) к конкретному
+файлу: открой его в Figma Desktop и запусти плагин <strong>Figma Desktop Bridge</strong>.
+Сам пак этот доступ не создаёт. Если подключение не отвечает, агент об этом
+скажет, а не будет делать вид, что видел слои.</li>
+<li>При установке npm может писать об «уязвимостях» в инструментах сборки. Это
+известно и не влияет на сайт. Не запускай <code>npm audit fix --force</code>: он
+откатывает Next.js на старую версию.</li>
+<li>Демонстрационные салатовый цвет, шрифт Manrope и картинки не должны остаться
+на сайте клиента: агент убирает их в начале.</li>
 <li>Скриншот показывает только видимое состояние: точный шрифт, мобильную
 версию и поведение при наведении иногда приходится уточнять.</li>
 <li>Новые проекты не получают обновления шаблона автоматически.</li>
 <li>Язык сайта по умолчанию английский; другой язык укажи в стартовом запросе.</li>
+<li>Первая отправка на GitHub, публикация и каждое обновление ссылки клиента —
+только после твоего «да».</li>
 <li>Переходишь между Claude и Codex — сохрани состояние промптом 2а.</li>
 </ul>
 </div></details><details class="topic" id="topic-831f5ea8f7" data-group="reference" data-prompt="false"><summary><h3 class="topic-title">Глобальные сценарии и независимая проверка</h3><span class="chevron" aria-hidden="true"></span></summary><div class="topic-body"><p>Это личное дополнение: глобальные навыки <code>project-design-workflow</code> и
@@ -1890,7 +2297,10 @@ Storybook.</li>
 <p><a href="https://github.com/maksymm-ops/site-starter-max-edition-claude/blob/main/AGENTS.md">AGENTS.md: правила проекта</a></p>
 </li>
 <li>
-<p><a href="https://github.com/maksymm-ops/site-starter-max-edition-claude/tree/main/.claude/skills">Навыки шаблона</a></p>
+<p><a href="https://github.com/maksymm-ops/site-starter-max-edition-claude/tree/main/.agents/skills">Навыки шаблона</a></p>
+</li>
+<li>
+<p><a href="https://github.com/maksymm-ops/light-starter/blob/main/README.md">README лёгкого пака Light</a></p>
 </li>
 <li>
 <p><a href="https://github.com/maisjandesign/codex-nextjs-site-starter">Исходный стартер Маиса</a></p>

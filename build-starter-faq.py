@@ -11,7 +11,7 @@ OUTPUT = ROOT / "index.html"
 md = MarkdownIt("commonmark", {"html": False}).enable("table")
 
 GROUPS = [
-    ("start", "Начало работы", "Выбор шаблона, материалы и первый сайт"),
+    ("start", "Начало работы", "Какой пак взять, материалы и первый сайт"),
     ("tools", "Claude и Codex", "Что общее, чем отличаются и как подготовить компьютер"),
     ("context", "Контекст и перенос", "Бриф, новый чат, SSD и другой компьютер"),
     ("system", "Дизайн-система", "Концепт, общие элементы и Storybook"),
@@ -24,7 +24,11 @@ ICON_NAMES = dict(zip([g[0] for g in GROUPS], ['flag', 'terminal', 'folder', 'gr
 ART = {group: (ROOT / 'assets' / 'feather' / (name + '.svg')).read_text(encoding='utf-8') for group, name in ICON_NAMES.items()}
 
 # Old anchors of renamed topics keep working: the page script opens the topic by alias.
-ALIASES = {"Как пользоваться стартером сайтов (Claude Code и Codex)": ["Как пользоваться codex-nextjs-site-starter"]}
+ALIASES = {
+    "Как пользоваться стартером сайтов (Claude Code и Codex)": ["Как пользоваться codex-nextjs-site-starter"],
+    "Какой пак взять: Site Starter или Light": ["Когда использовать этот шаблон"],
+    "Light: дизайн в Figma и проекты без кода": ["Лёгкий пак для небольших задач"],
+}
 
 def title_markup(title):
     match = re.match(r'^(Промпт \d+[а-я]?\.)\s+(.+)$', title)
@@ -54,9 +58,9 @@ def group_for(title):
         return "pages"
     if re.match(r"Промпт (7|8|9|10)\.", title) or title == "Когда запускается независимая проверка":
         return "review"
-    if title == "GitHub: рабочие сценарии":
+    if title in {"GitHub: рабочие сценарии", "Короткие команды"}:
         return "context"
-    if title in {"Словарь для дизайнера", "Какие навыки входят в комплект", "Ежедневный короткий порядок", "Что важно помнить", "Глобальные сценарии и независимая проверка", "Что включено", "Что шаблон делает по умолчанию", "Источники"}:
+    if title in {"Словарь для дизайнера", "Какие навыки входят в комплект", "Ежедневный короткий порядок", "Как тратить меньше токенов", "Частые вопросы", "Что важно помнить", "Глобальные сценарии и независимая проверка", "Что включено", "Что шаблон делает по умолчанию", "Источники"}:
         return "reference"
     return "start"
 

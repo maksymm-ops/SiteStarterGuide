@@ -1,6 +1,6 @@
 # Site Starter Guide
 
-Русская памятка по стартеру сайтов для Claude Code и Codex (шаблон site-starter-max-edition-claude на основе codex-nextjs-site-starter): сценарии работы и готовые промпты.
+Русская памятка по двум пакам для Claude Code и Codex: **Site Starter** (сайты в коде: по Figma, скриншоту или брифу) и **Light** (дизайн в Figma и проекты без кода). Какой пак взять, сценарии работы и готовые промпты.
 
 **Открыть гайд:** https://maksymm-ops.github.io/SiteStarterGuide/
 
@@ -24,5 +24,5 @@ http://127.0.0.1:8767/.
 - `build-starter-faq.py` — сборщик страницы из текста и шаблона.
 - `assets/feather/` — исходные иконки Feather и их лицензия MIT.
 
-Основа гайда: https://github.com/maisjandesign/codex-nextjs-site-starter.
-Это отдельная памятка, а не копия стартового проекта сайта.
+Паки: [site-starter-max-edition-claude](https://github.com/maksymm-ops/site-starter-max-edition-claude) (приватный, на основе [стартера Маиса](https://github.com/maisjandesign/codex-nextjs-site-starter)) и [light-starter](https://github.com/maksymm-ops/light-starter).
+Это отдельная памятка, а не копия паков.
